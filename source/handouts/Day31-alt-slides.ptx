@@ -656,4 +656,213 @@
 
 
 
+
+
+<paragraphs>
+  <title>Geometric Distance Measures</title>
+
+  <p>
+    Geometric distance measures assume that observations can be represented as points in a coordinate space. They differ in how they measure separation and aggregate differences across coordinates.
+  </p>
+
+  <p><term>Euclidean Distance (L2)</term>
+  <md>
+    d(x,y) = \sqrt{\sum_{i=1}^{p}(x_i-y_i)^2}
+  </md>
+    </p>
+  <p>
+    Euclidean distance measures the straight-line distance between two observations. Its underlying assumptions include:
+  <ul>
+    <li><p>Differences along all coordinate directions are comparable.</p></li>
+    <li><p>The shortest straight-line path represents separation.</p></li>
+    <li><p>Coordinates are measured on compatible scales.</p></li>
+    <li><p>Large coordinate differences receive disproportionately more weight because differences are squared.</p></li>
+  </ul>
+  </p>
+  <p><term>Implicit worldview:</term> Geometry is governed by ordinary straight-line distance.</p>
+
+  <p><term>Cosine Dissimilarity</term>
+  <md>
+    d(x,y) = 1 - \frac{x \cdot y}{\|x\|\|y\|}
+  </md>
+    </p>
+  <p>
+    Cosine dissimilarity measures the angular difference between two vectors rather than their absolute separation. Its underlying assumptions include:
+  <ul>
+    <li><p>Direction matters more than magnitude.</p></li>
+    <li><p>Two vectors pointing in the same direction are similar, even if their magnitudes differ substantially.</p></li>
+    <li><p>The origin is meaningful because vectors are compared by their orientation relative to it.</p></li>
+  </ul>
+  </p>
+  <p><term>Implicit worldview:</term> The pattern or orientation of features matters more than their absolute values.</p>
+  <p><term>Applications:</term> Text vectors, document embeddings, and high-dimensional feature representations.</p>
+
+  <p><term>Hamming Distance</term>
+  <md>
+    d(x,y) = \sum_{i=1}^{p} \mathbf{1}(x_i \neq y_i)
+  </md>
+    </p>
+  <p>
+    Hamming distance counts the number of positions at which two observations differ. Its underlying assumptions include:
+  <ul>
+    <li><p>Features are categorical, discrete, or binary.</p></li>
+    <li><p>Each position has equal importance.</p></li>
+    <li><p>A mismatch has the same cost regardless of which feature differs.</p></li>
+    <li><p>Positions have an established correspondence.</p></li>
+  </ul>
+  </p>
+  <p><term>Implicit worldview:</term> What matters is the number of disagreements, not their magnitude.</p>
+  <p><term>Applications:</term> Binary strings, genetic sequences, and categorical feature vectors.</p>
+
+  <p><term>Manhattan Distance (L1)</term>
+  <md>
+    d(x,y) = \sum_{i=1}^{p}|x_i-y_i|
+  </md>
+    </p>
+  <p>
+    Manhattan distance measures separation by adding the absolute coordinate-wise differences. Its underlying assumptions include:
+  <ul>
+    <li><p>Differences accumulate additively across dimensions.</p></li>
+    <li><p>Movement or separation is measured along coordinate directions.</p></li>
+    <li><p>Every coordinate contributes linearly.</p></li>
+    <li><p>Large deviations do not receive the same disproportionate penalty as in Euclidean distance.</p></li>
+  </ul>
+  </p>
+  <p><term>Implicit worldview:</term> Total coordinate-wise change determines separation.</p>
+  <p><term>Applications:</term> High-dimensional data, sparse data, and settings where additive deviations are natural.</p>
+
+  <p><term>Minkowski Distance (Lp)</term>
+  <md>
+    d_p(x,y) = \left(\sum_{i=1}^{p}|x_i-y_i|^p\right)^{1/p}
+  </md>
+    </p>
+  <p>
+    Minkowski distance generalizes several familiar distance measures through a parameter that determines how coordinate-wise differences are aggregated.
+  </p>
+  <p>The parameter p controls the sensitivity to large differences:
+  <ul>
+    <li><p><m>p=1</m>: Manhattan distance.</p></li>
+    <li><p><m>p=2</m>: Euclidean distance.</p></li>
+    <li><p><m>p=3</m>: Greater emphasis on large coordinate differences than Euclidean distance.</p></li>
+    <li><p><m>p=\infty</m>: Chebyshev distance.</p></li>
+    <li><p><m>0&lt;p&lt;1</m>: Quasi-norms, which do not satisfy the triangle inequality and therefore are not metrics.</p></li>
+  </ul>
+  </p>
+  <p><term>Implicit worldview:</term> There is a meaningful way to aggregate coordinate-wise differences, and the exponent controls sensitivity to large deviations.</p>
+
+  <p><term>Chebyshev Distance (L-infinity)</term>
+  <md>
+    d(x,y) = \max_{i=1,\ldots,p}|x_i-y_i|
+  </md>
+    </p>
+  <p>
+    Chebyshev distance measures separation using the largest coordinate-wise difference. Its underlying assumptions include:
+  <ul>
+    <li><p>The largest coordinate-wise difference determines overall separation.</p></li>
+    <li><p>Other differences matter only insofar as they exceed the current maximum.</p></li>
+    <li><p>A single substantial discrepancy can dominate the comparison.</p></li>
+  </ul>
+  </p>
+  <p><term>Implicit worldview:</term> Two observations are as different as their most different feature.</p>
+  <p><term>Applications:</term> Worst-case error, tolerance specifications, and maximum coordinate deviation.</p>
+</paragraphs>
+
+<paragraphs>
+  <title>Set-Based Dissimilarity Measures</title>
+
+  <p>
+    Set-based dissimilarity measures compare observations by examining the overlap between their sets of features. They are particularly useful for binary data, where the presence or absence of a feature is more important than its numerical magnitude.
+  </p>
+
+  <p><term>Jaccard Dissimilarity</term>
+  <md>
+    d_J(A,B) = 1 - \frac{|A \cap B|}{|A \cup B|}
+  </md>
+    </p>
+  <p>
+    Jaccard dissimilarity measures the proportion of elements in the union of two sets that are not shared. Its underlying assumptions include:
+  <ul>
+    <li><p>Only the presence of features matters, not their magnitudes.</p></li>
+    <li><p>Shared absences do not contribute to similarity.</p></li>
+    <li><p>Overlap is measured relative to the total number of distinct elements present in either set.</p></li>
+  </ul>
+  </p>
+  <p><term>Implicit worldview:</term> Two observations are similar when they share a large proportion of the features present in at least one of them.</p>
+  <p><term>Applications:</term> Binary data, document similarity, and ecological presence-absence data.</p>
+
+  <p><term>Sørensen-Dice Dissimilarity</term>
+  <md>
+    d_D(A,B) = 1 - \frac{2|A \cap B|}{|A|+|B|}
+  </md>
+    </p>
+  <p>
+    Sørensen-Dice dissimilarity measures overlap while giving shared elements twice the weight in the numerator. Its underlying assumptions include:
+  <ul>
+    <li><p>Shared elements are the primary evidence of similarity.</p></li>
+    <li><p>Set sizes provide the normalization.</p></li>
+    <li><p>Shared absences do not contribute to similarity.</p></li>
+  </ul>
+  </p>
+  <p><term>Implicit worldview:</term> Similarity is determined by how much of each set is shared.</p>
+  <p><term>Applications:</term> Image segmentation, information retrieval, and binary feature comparison.</p>
+
+  <p>
+    Jaccard and Sørensen-Dice similarities are closely related. They produce the same ordering of pairs by similarity, but their numerical values differ.
+  </p>
+</paragraphs>
+
+<paragraphs>
+  <title>Geographic Dissimilarity Measures</title>
+
+  <p>
+    Geographic distance measures account for the geometry of the Earth's surface rather than treating geographic coordinates as ordinary Cartesian coordinates.
+  </p>
+
+  <p><term>Haversine Distance</term>
+  <md>
+    a = \sin^2\left(\frac{\Delta \phi}{2}\right)
+    + \cos(\phi_1)\cos(\phi_2)
+    \sin^2\left(\frac{\Delta \lambda}{2}\right)
+  </md>
+  <md>
+    d = 2R\arcsin(\sqrt{a})
+  </md>
+    </p>
+  <p>
+    Haversine distance estimates the shortest distance along the surface of a sphere between two points specified by latitude and longitude. Its underlying assumptions include:
+  <ul>
+    <li><p>Coordinates represent geographic locations given by latitude and longitude.</p></li>
+    <li><p>The Earth is approximated as a sphere with radius R.</p></li>
+    <li><p>Distance is measured along the spherical surface rather than through the Earth's interior.</p></li>
+  </ul>
+  </p>
+  <p><term>Implicit worldview:</term> Geographic proximity is determined by distance along the Earth's curved surface.</p>
+  <p><term>Applications:</term> Travel distance estimation, spatial clustering, and geographic data analysis.</p>
+</paragraphs>
+
+<paragraphs>
+  <title>How the Choice of Dissimilarity Changes the Comparison</title>
+
+  <p>
+    Consider three observations in two-dimensional space:
+  <md>
+    A=(1,1), \qquad B=(10,10), \qquad C=(1,10).
+  </md>
+  </p>
+  <p>
+    Different dissimilarity measures can produce different interpretations of which observations are most similar:
+  <ul>
+    <li><p>Euclidean distance considers A and C closer than A and B because their straight-line separation is smaller.</p></li>
+    <li><p>Cosine dissimilarity considers A and B identical in direction, even though their magnitudes differ substantially.</p></li>
+    <li><p>Manhattan distance also considers A and C closer than A and B, but adds coordinate-wise differences rather than measuring straight-line separation.</p></li>
+    <li><p>Chebyshev distance considers only the largest coordinate-wise difference between each pair.</p></li>
+  </ul>
+  </p>
+
+  <p>
+    The choice of dissimilarity measure therefore encodes a particular notion of what it means for two observations to be similar. A clustering algorithm uses these pairwise dissimilarities to determine how observations are grouped. Changing the measure can change the resulting clusters, even when the observations and clustering algorithm remain the same.
+  </p>
+</paragraphs>
+
+
     </handout>

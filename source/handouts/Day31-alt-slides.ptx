@@ -311,7 +311,7 @@
             <image source="figures/Fig12-12a.png" width="50%">
                 <shortdescription>Illustration of complete linkage between two clusters.</shortdescription>
             </image>
-            <p>Distance between clusters \(A\) and \(B\): the largest distance between any pair of points, one from each cluster.</p>
+            <p>Distance between clusters <m>A</m> and <m>B</m>: the largest distance between any pair of points, one from each cluster.</p>
             <p>
                 <md>
                     L(A,B) = \max_{a \in A,\; b \in B} \|a-b\|

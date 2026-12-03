@@ -3804,6 +3804,853 @@ p_8 &amp;= \frac{e^{3}}{Z} \approx \frac{20.0855}{242.9988} \approx 0.0827.
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Task 279.a"><a tabindex="-1" href="#task-color-swap-test" title="Copy heading and permalink for Task 279.a" aria-label="Copy heading and permalink for Task 279.a">🔗</a></div>
 </article><div class="autopermalink" aria-hidden="true" data-description="Checkpoint 279: CNN: Aurebesh Digits-shortcut learning"><a tabindex="-1" href="#ex-aurebesh-color-experiments" title="Copy heading and permalink for Checkpoint 279: CNN: Aurebesh Digits-shortcut learning" aria-label="Copy heading and permalink for Checkpoint 279: CNN: Aurebesh Digits-shortcut learning">🔗</a></div>
+</article></details>
+<details id="ex-hierarchical-clustering-linkage" class="exercise exercise-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Checkpoint</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">280</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Clustering: Dendrograms from data points.</span>
+</h3></summary>
+<article class="exercise exercise-like knowl__content">
+<div class="introduction" id="ex-hierarchical-clustering-linkage-2">
+<div class="para" id="ex-hierarchical-clustering-linkage-2-1">Consider the following eight observations in the plane: <span class="process-math">\(A=(0,0)\text{,}\)</span> <span class="process-math">\(B=(0.8,0.4)\text{,}\)</span> <span class="process-math">\(C=(1.5,0)\text{,}\)</span> <span class="process-math">\(D=(0.2,1)\text{,}\)</span> <span class="process-math">\(E=(4,0)\text{,}\)</span> <span class="process-math">\(F=(0.8,0.2)\text{,}\)</span> <span class="process-math">\(G=(5.5,0.4)\text{,}\)</span> and <span class="process-math">\(H=(0.6,1)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-linkage-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="ex-hierarchical-clustering-linkage-2-2">Using the Euclidean distance as the dissimilarity measure, perform agglomerative hierarchical clustering and sketch the full dendrogram for each of the following linkage methods. Label the height of every fusion in your dendrogram.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-linkage-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+<article class="task exercise-like" id="ex-hierarchical-clustering-linkage-3"><h4 class="heading"><span class="codenumber">(a)</span></h4>
+<div class="para" id="ex-hierarchical-clustering-linkage-3-1-1">Use single linkage.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-linkage-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-hierarchical-clustering-linkage-3-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para" id="ex-hierarchical-clustering-linkage-3-2-1">The sequence of fusions and their corresponding heights is:<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-linkage-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="ex-hierarchical-clustering-linkage-3-2-2">
+<ol class="decimal" id="ex-hierarchical-clustering-linkage-3-2-2-1">
+<li id="ex-hierarchical-clustering-linkage-3-2-2-1-1">
+<div class="para" id="ex-hierarchical-clustering-linkage-3-2-2-1-1-1">
+<span class="process-math">\(B\)</span> and <span class="process-math">\(F\)</span> merge at height <span class="process-math">\(0.200\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-linkage-3-2-2-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 1"><a tabindex="-1" href="#ex-hierarchical-clustering-linkage-3-2-2-1-1" title="Copy heading and permalink for Item 1" aria-label="Copy heading and permalink for Item 1">🔗</a></div>
+</li>
+<li id="ex-hierarchical-clustering-linkage-3-2-2-1-2">
+<div class="para" id="ex-hierarchical-clustering-linkage-3-2-2-1-2-1">
+<span class="process-math">\(D\)</span> and <span class="process-math">\(H\)</span> merge at height <span class="process-math">\(0.400\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-linkage-3-2-2-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 2"><a tabindex="-1" href="#ex-hierarchical-clustering-linkage-3-2-2-1-2" title="Copy heading and permalink for Item 2" aria-label="Copy heading and permalink for Item 2">🔗</a></div>
+</li>
+<li id="ex-hierarchical-clustering-linkage-3-2-2-1-3">
+<div class="para" id="ex-hierarchical-clustering-linkage-3-2-2-1-3-1">
+<span class="process-math">\(\{B,F\}\)</span> and <span class="process-math">\(\{D,H\}\)</span> merge at height <span class="process-math">\(0.632\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-linkage-3-2-2-1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 3"><a tabindex="-1" href="#ex-hierarchical-clustering-linkage-3-2-2-1-3" title="Copy heading and permalink for Item 3" aria-label="Copy heading and permalink for Item 3">🔗</a></div>
+</li>
+<li id="ex-hierarchical-clustering-linkage-3-2-2-1-4">
+<div class="para" id="ex-hierarchical-clustering-linkage-3-2-2-1-4-1">
+<span class="process-math">\(C\)</span> joins <span class="process-math">\(\{B,D,F,H\}\)</span> at height <span class="process-math">\(0.728\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-linkage-3-2-2-1-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 4"><a tabindex="-1" href="#ex-hierarchical-clustering-linkage-3-2-2-1-4" title="Copy heading and permalink for Item 4" aria-label="Copy heading and permalink for Item 4">🔗</a></div>
+</li>
+<li id="ex-hierarchical-clustering-linkage-3-2-2-1-5">
+<div class="para" id="ex-hierarchical-clustering-linkage-3-2-2-1-5-1">
+<span class="process-math">\(A\)</span> joins <span class="process-math">\(\{B,C,D,F,H\}\)</span> at height <span class="process-math">\(0.825\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-linkage-3-2-2-1-5-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 5"><a tabindex="-1" href="#ex-hierarchical-clustering-linkage-3-2-2-1-5" title="Copy heading and permalink for Item 5" aria-label="Copy heading and permalink for Item 5">🔗</a></div>
+</li>
+<li id="ex-hierarchical-clustering-linkage-3-2-2-1-6">
+<div class="para" id="ex-hierarchical-clustering-linkage-3-2-2-1-6-1">
+<span class="process-math">\(E\)</span> and <span class="process-math">\(G\)</span> merge at height <span class="process-math">\(1.552\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-linkage-3-2-2-1-6-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 6"><a tabindex="-1" href="#ex-hierarchical-clustering-linkage-3-2-2-1-6" title="Copy heading and permalink for Item 6" aria-label="Copy heading and permalink for Item 6">🔗</a></div>
+</li>
+<li id="ex-hierarchical-clustering-linkage-3-2-2-1-7">
+<div class="para" id="ex-hierarchical-clustering-linkage-3-2-2-1-7-1">
+<span class="process-math">\(\{A,B,C,D,F,H\}\)</span> and <span class="process-math">\(\{E,G\}\)</span> merge at height <span class="process-math">\(2.500\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-linkage-3-2-2-1-7-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 7"><a tabindex="-1" href="#ex-hierarchical-clustering-linkage-3-2-2-1-7" title="Copy heading and permalink for Item 7" aria-label="Copy heading and permalink for Item 7">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-linkage-3-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 280.a.1"><a tabindex="-1" href="#ex-hierarchical-clustering-linkage-3-2" title="Copy heading and permalink for Solution 280.a.1" aria-label="Copy heading and permalink for Solution 280.a.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 280.a"><a tabindex="-1" href="#ex-hierarchical-clustering-linkage-3" title="Copy heading and permalink for Task 280.a" aria-label="Copy heading and permalink for Task 280.a">🔗</a></div>
+</article>
+<article class="task exercise-like" id="ex-hierarchical-clustering-linkage-4"><h4 class="heading"><span class="codenumber">(b)</span></h4>
+<div class="para" id="ex-hierarchical-clustering-linkage-4-1-1">Use complete linkage.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-linkage-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-hierarchical-clustering-linkage-4-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para" id="ex-hierarchical-clustering-linkage-4-2-1">The sequence of fusions and their corresponding heights is:<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-linkage-4-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="ex-hierarchical-clustering-linkage-4-2-2">
+<ol class="decimal" id="ex-hierarchical-clustering-linkage-4-2-2-1">
+<li id="ex-hierarchical-clustering-linkage-4-2-2-1-1">
+<div class="para" id="ex-hierarchical-clustering-linkage-4-2-2-1-1-1">
+<span class="process-math">\(B\)</span> and <span class="process-math">\(F\)</span> merge at height <span class="process-math">\(0.200\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-linkage-4-2-2-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 1"><a tabindex="-1" href="#ex-hierarchical-clustering-linkage-4-2-2-1-1" title="Copy heading and permalink for Item 1" aria-label="Copy heading and permalink for Item 1">🔗</a></div>
+</li>
+<li id="ex-hierarchical-clustering-linkage-4-2-2-1-2">
+<div class="para" id="ex-hierarchical-clustering-linkage-4-2-2-1-2-1">
+<span class="process-math">\(D\)</span> and <span class="process-math">\(H\)</span> merge at height <span class="process-math">\(0.400\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-linkage-4-2-2-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 2"><a tabindex="-1" href="#ex-hierarchical-clustering-linkage-4-2-2-1-2" title="Copy heading and permalink for Item 2" aria-label="Copy heading and permalink for Item 2">🔗</a></div>
+</li>
+<li id="ex-hierarchical-clustering-linkage-4-2-2-1-3">
+<div class="para" id="ex-hierarchical-clustering-linkage-4-2-2-1-3-1">
+<span class="process-math">\(C\)</span> joins <span class="process-math">\(\{B,F\}\)</span> at height <span class="process-math">\(0.806\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-linkage-4-2-2-1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 3"><a tabindex="-1" href="#ex-hierarchical-clustering-linkage-4-2-2-1-3" title="Copy heading and permalink for Item 3" aria-label="Copy heading and permalink for Item 3">🔗</a></div>
+</li>
+<li id="ex-hierarchical-clustering-linkage-4-2-2-1-4">
+<div class="para" id="ex-hierarchical-clustering-linkage-4-2-2-1-4-1">
+<span class="process-math">\(A\)</span> joins <span class="process-math">\(\{D,H\}\)</span> at height <span class="process-math">\(1.166\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-linkage-4-2-2-1-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 4"><a tabindex="-1" href="#ex-hierarchical-clustering-linkage-4-2-2-1-4" title="Copy heading and permalink for Item 4" aria-label="Copy heading and permalink for Item 4">🔗</a></div>
+</li>
+<li id="ex-hierarchical-clustering-linkage-4-2-2-1-5">
+<div class="para" id="ex-hierarchical-clustering-linkage-4-2-2-1-5-1">
+<span class="process-math">\(E\)</span> and <span class="process-math">\(G\)</span> merge at height <span class="process-math">\(1.552\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-linkage-4-2-2-1-5-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 5"><a tabindex="-1" href="#ex-hierarchical-clustering-linkage-4-2-2-1-5" title="Copy heading and permalink for Item 5" aria-label="Copy heading and permalink for Item 5">🔗</a></div>
+</li>
+<li id="ex-hierarchical-clustering-linkage-4-2-2-1-6">
+<div class="para" id="ex-hierarchical-clustering-linkage-4-2-2-1-6-1">
+<span class="process-math">\(\{C,B,F\}\)</span> and <span class="process-math">\(\{A,D,H\}\)</span> merge at height <span class="process-math">\(1.640\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-linkage-4-2-2-1-6-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 6"><a tabindex="-1" href="#ex-hierarchical-clustering-linkage-4-2-2-1-6" title="Copy heading and permalink for Item 6" aria-label="Copy heading and permalink for Item 6">🔗</a></div>
+</li>
+<li id="ex-hierarchical-clustering-linkage-4-2-2-1-7">
+<div class="para" id="ex-hierarchical-clustering-linkage-4-2-2-1-7-1">
+<span class="process-math">\(\{A,B,C,D,F,H\}\)</span> and <span class="process-math">\(\{E,G\}\)</span> merge at height <span class="process-math">\(5.515\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-linkage-4-2-2-1-7-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 7"><a tabindex="-1" href="#ex-hierarchical-clustering-linkage-4-2-2-1-7" title="Copy heading and permalink for Item 7" aria-label="Copy heading and permalink for Item 7">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-linkage-4-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 280.b.1"><a tabindex="-1" href="#ex-hierarchical-clustering-linkage-4-2" title="Copy heading and permalink for Solution 280.b.1" aria-label="Copy heading and permalink for Solution 280.b.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 280.b"><a tabindex="-1" href="#ex-hierarchical-clustering-linkage-4" title="Copy heading and permalink for Task 280.b" aria-label="Copy heading and permalink for Task 280.b">🔗</a></div>
+</article>
+<article class="task exercise-like" id="ex-hierarchical-clustering-linkage-5"><h4 class="heading"><span class="codenumber">(c)</span></h4>
+<div class="para" id="ex-hierarchical-clustering-linkage-5-1-1">Use average linkage.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-linkage-5-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-hierarchical-clustering-linkage-5-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para" id="ex-hierarchical-clustering-linkage-5-2-1">The sequence of fusions and their corresponding heights is:<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-linkage-5-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="ex-hierarchical-clustering-linkage-5-2-2">
+<ol class="decimal" id="ex-hierarchical-clustering-linkage-5-2-2-1">
+<li id="ex-hierarchical-clustering-linkage-5-2-2-1-1">
+<div class="para" id="ex-hierarchical-clustering-linkage-5-2-2-1-1-1">
+<span class="process-math">\(B\)</span> and <span class="process-math">\(F\)</span> merge at height <span class="process-math">\(0.200\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-linkage-5-2-2-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 1"><a tabindex="-1" href="#ex-hierarchical-clustering-linkage-5-2-2-1-1" title="Copy heading and permalink for Item 1" aria-label="Copy heading and permalink for Item 1">🔗</a></div>
+</li>
+<li id="ex-hierarchical-clustering-linkage-5-2-2-1-2">
+<div class="para" id="ex-hierarchical-clustering-linkage-5-2-2-1-2-1">
+<span class="process-math">\(D\)</span> and <span class="process-math">\(H\)</span> merge at height <span class="process-math">\(0.400\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-linkage-5-2-2-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 2"><a tabindex="-1" href="#ex-hierarchical-clustering-linkage-5-2-2-1-2" title="Copy heading and permalink for Item 2" aria-label="Copy heading and permalink for Item 2">🔗</a></div>
+</li>
+<li id="ex-hierarchical-clustering-linkage-5-2-2-1-3">
+<div class="para" id="ex-hierarchical-clustering-linkage-5-2-2-1-3-1">
+<span class="process-math">\(C\)</span> joins <span class="process-math">\(\{B,F\}\)</span> at height <span class="process-math">\(0.767\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-linkage-5-2-2-1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 3"><a tabindex="-1" href="#ex-hierarchical-clustering-linkage-5-2-2-1-3" title="Copy heading and permalink for Item 3" aria-label="Copy heading and permalink for Item 3">🔗</a></div>
+</li>
+<li id="ex-hierarchical-clustering-linkage-5-2-2-1-4">
+<div class="para" id="ex-hierarchical-clustering-linkage-5-2-2-1-4-1">
+<span class="process-math">\(\{D,H\}\)</span> and <span class="process-math">\(\{B,C,F\}\)</span> merge at height <span class="process-math">\(1.049\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-linkage-5-2-2-1-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 4"><a tabindex="-1" href="#ex-hierarchical-clustering-linkage-5-2-2-1-4" title="Copy heading and permalink for Item 4" aria-label="Copy heading and permalink for Item 4">🔗</a></div>
+</li>
+<li id="ex-hierarchical-clustering-linkage-5-2-2-1-5">
+<div class="para" id="ex-hierarchical-clustering-linkage-5-2-2-1-5-1">
+<span class="process-math">\(A\)</span> joins <span class="process-math">\(\{B,C,D,F,H\}\)</span> at height <span class="process-math">\(1.081\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-linkage-5-2-2-1-5-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 5"><a tabindex="-1" href="#ex-hierarchical-clustering-linkage-5-2-2-1-5" title="Copy heading and permalink for Item 5" aria-label="Copy heading and permalink for Item 5">🔗</a></div>
+</li>
+<li id="ex-hierarchical-clustering-linkage-5-2-2-1-6">
+<div class="para" id="ex-hierarchical-clustering-linkage-5-2-2-1-6-1">
+<span class="process-math">\(E\)</span> and <span class="process-math">\(G\)</span> merge at height <span class="process-math">\(1.552\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-linkage-5-2-2-1-6-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 6"><a tabindex="-1" href="#ex-hierarchical-clustering-linkage-5-2-2-1-6" title="Copy heading and permalink for Item 6" aria-label="Copy heading and permalink for Item 6">🔗</a></div>
+</li>
+<li id="ex-hierarchical-clustering-linkage-5-2-2-1-7">
+<div class="para" id="ex-hierarchical-clustering-linkage-5-2-2-1-7-1">
+<span class="process-math">\(\{A,B,C,D,F,H\}\)</span> and <span class="process-math">\(\{E,G\}\)</span> merge at height <span class="process-math">\(4.134\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-linkage-5-2-2-1-7-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 7"><a tabindex="-1" href="#ex-hierarchical-clustering-linkage-5-2-2-1-7" title="Copy heading and permalink for Item 7" aria-label="Copy heading and permalink for Item 7">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-linkage-5-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 280.c.1"><a tabindex="-1" href="#ex-hierarchical-clustering-linkage-5-2" title="Copy heading and permalink for Solution 280.c.1" aria-label="Copy heading and permalink for Solution 280.c.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 280.c"><a tabindex="-1" href="#ex-hierarchical-clustering-linkage-5" title="Copy heading and permalink for Task 280.c" aria-label="Copy heading and permalink for Task 280.c">🔗</a></div>
+</article>
+<article class="task exercise-like" id="ex-hierarchical-clustering-linkage-6"><h4 class="heading"><span class="codenumber">(d)</span></h4>
+<div class="para" id="ex-hierarchical-clustering-linkage-6-1-1">Use centroid linkage.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-linkage-6-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-hierarchical-clustering-linkage-6-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para" id="ex-hierarchical-clustering-linkage-6-2-1">The sequence of fusions and their corresponding heights is:<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-linkage-6-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="ex-hierarchical-clustering-linkage-6-2-2">
+<ol class="decimal" id="ex-hierarchical-clustering-linkage-6-2-2-1">
+<li id="ex-hierarchical-clustering-linkage-6-2-2-1-1">
+<div class="para" id="ex-hierarchical-clustering-linkage-6-2-2-1-1-1">
+<span class="process-math">\(B\)</span> and <span class="process-math">\(F\)</span> merge at height <span class="process-math">\(0.200\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-linkage-6-2-2-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 1"><a tabindex="-1" href="#ex-hierarchical-clustering-linkage-6-2-2-1-1" title="Copy heading and permalink for Item 1" aria-label="Copy heading and permalink for Item 1">🔗</a></div>
+</li>
+<li id="ex-hierarchical-clustering-linkage-6-2-2-1-2">
+<div class="para" id="ex-hierarchical-clustering-linkage-6-2-2-1-2-1">
+<span class="process-math">\(D\)</span> and <span class="process-math">\(H\)</span> merge at height <span class="process-math">\(0.400\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-linkage-6-2-2-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 2"><a tabindex="-1" href="#ex-hierarchical-clustering-linkage-6-2-2-1-2" title="Copy heading and permalink for Item 2" aria-label="Copy heading and permalink for Item 2">🔗</a></div>
+</li>
+<li id="ex-hierarchical-clustering-linkage-6-2-2-1-3">
+<div class="para" id="ex-hierarchical-clustering-linkage-6-2-2-1-3-1">
+<span class="process-math">\(C\)</span> joins <span class="process-math">\(\{B,F\}\)</span> at height <span class="process-math">\(0.762\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-linkage-6-2-2-1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 3"><a tabindex="-1" href="#ex-hierarchical-clustering-linkage-6-2-2-1-3" title="Copy heading and permalink for Item 3" aria-label="Copy heading and permalink for Item 3">🔗</a></div>
+</li>
+<li id="ex-hierarchical-clustering-linkage-6-2-2-1-4">
+<div class="para" id="ex-hierarchical-clustering-linkage-6-2-2-1-4-1">
+<span class="process-math">\(\{D,H\}\)</span> and <span class="process-math">\(\{B,C,F\}\)</span> merge at height <span class="process-math">\(1.020\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-linkage-6-2-2-1-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 4"><a tabindex="-1" href="#ex-hierarchical-clustering-linkage-6-2-2-1-4" title="Copy heading and permalink for Item 4" aria-label="Copy heading and permalink for Item 4">🔗</a></div>
+</li>
+<li id="ex-hierarchical-clustering-linkage-6-2-2-1-5">
+<div class="para" id="ex-hierarchical-clustering-linkage-6-2-2-1-5-1">
+<span class="process-math">\(A\)</span> joins <span class="process-math">\(\{B,C,D,F,H\}\)</span> at height <span class="process-math">\(0.937\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-linkage-6-2-2-1-5-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 5"><a tabindex="-1" href="#ex-hierarchical-clustering-linkage-6-2-2-1-5" title="Copy heading and permalink for Item 5" aria-label="Copy heading and permalink for Item 5">🔗</a></div>
+</li>
+<li id="ex-hierarchical-clustering-linkage-6-2-2-1-6">
+<div class="para" id="ex-hierarchical-clustering-linkage-6-2-2-1-6-1">
+<span class="process-math">\(E\)</span> and <span class="process-math">\(G\)</span> merge at height <span class="process-math">\(1.552\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-linkage-6-2-2-1-6-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 6"><a tabindex="-1" href="#ex-hierarchical-clustering-linkage-6-2-2-1-6" title="Copy heading and permalink for Item 6" aria-label="Copy heading and permalink for Item 6">🔗</a></div>
+</li>
+<li id="ex-hierarchical-clustering-linkage-6-2-2-1-7">
+<div class="para" id="ex-hierarchical-clustering-linkage-6-2-2-1-7-1">
+<span class="process-math">\(\{A,B,C,D,F,H\}\)</span> and <span class="process-math">\(\{E,G\}\)</span> merge at height <span class="process-math">\(4.107\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-linkage-6-2-2-1-7-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 7"><a tabindex="-1" href="#ex-hierarchical-clustering-linkage-6-2-2-1-7" title="Copy heading and permalink for Item 7" aria-label="Copy heading and permalink for Item 7">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-linkage-6-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="ex-hierarchical-clustering-linkage-6-2-3">Notice that an inversion occurs: the fifth fusion takes place at height <span class="process-math">\(0.937\text{,}\)</span> which is lower than the height of the preceding fusion, <span class="process-math">\(1.020\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-linkage-6-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 280.d.1"><a tabindex="-1" href="#ex-hierarchical-clustering-linkage-6-2" title="Copy heading and permalink for Solution 280.d.1" aria-label="Copy heading and permalink for Solution 280.d.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 280.d"><a tabindex="-1" href="#ex-hierarchical-clustering-linkage-6" title="Copy heading and permalink for Task 280.d" aria-label="Copy heading and permalink for Task 280.d">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Checkpoint 280: Clustering: Dendrograms from data points"><a tabindex="-1" href="#ex-hierarchical-clustering-linkage" title="Copy heading and permalink for Checkpoint 280: Clustering: Dendrograms from data points" aria-label="Copy heading and permalink for Checkpoint 280: Clustering: Dendrograms from data points">🔗</a></div>
+</article></details>
+<details id="ex-hierarchical-clustering-distance-matrix" class="exercise exercise-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Checkpoint</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">281</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Clustering: Dendrogram from a Dissimilarity Matrix.</span>
+</h3></summary>
+<article class="exercise exercise-like knowl__content">
+<div class="introduction" id="ex-hierarchical-clustering-distance-matrix-2">
+<div class="para" id="ex-hierarchical-clustering-distance-matrix-2-1">Consider six observations in the plane, labeled <span class="process-math">\(A\text{,}\)</span> <span class="process-math">\(B\text{,}\)</span> <span class="process-math">\(C\text{,}\)</span> <span class="process-math">\(D\text{,}\)</span> <span class="process-math">\(E\text{,}\)</span> and <span class="process-math">\(F\text{,}\)</span> with coordinates given below:<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-distance-matrix-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<figure class="table table-like" id="tab-planar-observations"><figcaption><span class="type">Table</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">282<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Planar observations<div class="autopermalink" aria-hidden="true" data-description="Table 282: Planar observations"><a tabindex="-1" href="#tab-planar-observations" title="Copy heading and permalink for Table 282: Planar observations" aria-label="Copy heading and permalink for Table 282: Planar observations">🔗</a></div></figcaption><div class="tabular-box natural-width"><table class="tabular">
+<tr>
+<td class="l m b0 r0 l0 t0 lines">Observation</td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(x_1\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(x_2\)</span></td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines">A</td>
+<td class="l m b0 r0 l0 t0 lines">0.0</td>
+<td class="l m b0 r0 l0 t0 lines">0.0</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines">B</td>
+<td class="l m b0 r0 l0 t0 lines">0.8</td>
+<td class="l m b0 r0 l0 t0 lines">0.3</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines">C</td>
+<td class="l m b0 r0 l0 t0 lines">2.8</td>
+<td class="l m b0 r0 l0 t0 lines">1.8</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines">D</td>
+<td class="l m b0 r0 l0 t0 lines">3.5</td>
+<td class="l m b0 r0 l0 t0 lines">2.1</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines">E</td>
+<td class="l m b0 r0 l0 t0 lines">6.0</td>
+<td class="l m b0 r0 l0 t0 lines">0.2</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines">F</td>
+<td class="l m b0 r0 l0 t0 lines">6.5</td>
+<td class="l m b0 r0 l0 t0 lines">1.0</td>
+</tr>
+</table></div>
+</figure>
+<div class="para" id="ex-hierarchical-clustering-distance-matrix-2-3">The pairwise Euclidean distances between the observations are provided in the following dissimilarity matrix:<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-distance-matrix-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<figure class="table table-like" id="tab-euclidean-distance-matrix"><figcaption><span class="type">Table</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">283<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Pairwise Euclidean distance matrix<div class="autopermalink" aria-hidden="true" data-description="Table 283: Pairwise Euclidean distance matrix"><a tabindex="-1" href="#tab-euclidean-distance-matrix" title="Copy heading and permalink for Table 283: Pairwise Euclidean distance matrix" aria-label="Copy heading and permalink for Table 283: Pairwise Euclidean distance matrix">🔗</a></div></figcaption><div class="tabular-box natural-width"><table class="tabular">
+<tr>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(\text{Observation}\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(A\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(B\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(C\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(D\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(E\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(F\)</span></td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(A\)</span></td>
+<td class="l m b0 r0 l0 t0 lines">0</td>
+<td class="l m b0 r0 l0 t0 lines">0.854</td>
+<td class="l m b0 r0 l0 t0 lines">3.329</td>
+<td class="l m b0 r0 l0 t0 lines">4.082</td>
+<td class="l m b0 r0 l0 t0 lines">6.003</td>
+<td class="l m b0 r0 l0 t0 lines">6.576</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(B\)</span></td>
+<td class="l m b0 r0 l0 t0 lines">0.854</td>
+<td class="l m b0 r0 l0 t0 lines">0</td>
+<td class="l m b0 r0 l0 t0 lines">2.500</td>
+<td class="l m b0 r0 l0 t0 lines">3.245</td>
+<td class="l m b0 r0 l0 t0 lines">5.201</td>
+<td class="l m b0 r0 l0 t0 lines">5.743</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(C\)</span></td>
+<td class="l m b0 r0 l0 t0 lines">3.329</td>
+<td class="l m b0 r0 l0 t0 lines">2.500</td>
+<td class="l m b0 r0 l0 t0 lines">0</td>
+<td class="l m b0 r0 l0 t0 lines">0.762</td>
+<td class="l m b0 r0 l0 t0 lines">3.578</td>
+<td class="l m b0 r0 l0 t0 lines">3.785</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(D\)</span></td>
+<td class="l m b0 r0 l0 t0 lines">4.082</td>
+<td class="l m b0 r0 l0 t0 lines">3.245</td>
+<td class="l m b0 r0 l0 t0 lines">0.762</td>
+<td class="l m b0 r0 l0 t0 lines">0</td>
+<td class="l m b0 r0 l0 t0 lines">3.140</td>
+<td class="l m b0 r0 l0 t0 lines">3.195</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(E\)</span></td>
+<td class="l m b0 r0 l0 t0 lines">6.003</td>
+<td class="l m b0 r0 l0 t0 lines">5.201</td>
+<td class="l m b0 r0 l0 t0 lines">3.578</td>
+<td class="l m b0 r0 l0 t0 lines">3.140</td>
+<td class="l m b0 r0 l0 t0 lines">0</td>
+<td class="l m b0 r0 l0 t0 lines">0.943</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(F\)</span></td>
+<td class="l m b0 r0 l0 t0 lines">6.576</td>
+<td class="l m b0 r0 l0 t0 lines">5.743</td>
+<td class="l m b0 r0 l0 t0 lines">3.785</td>
+<td class="l m b0 r0 l0 t0 lines">3.195</td>
+<td class="l m b0 r0 l0 t0 lines">0.943</td>
+<td class="l m b0 r0 l0 t0 lines">0</td>
+</tr>
+</table></div>
+</figure>
+<div class="para" id="ex-hierarchical-clustering-distance-matrix-2-5">For each of the following linkage methods, construct the full dendrogram using the given dissimilarity matrix. Show the sequence of fusions and label the dissimilarity height at which each fusion occurs.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-distance-matrix-2-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+<article class="task exercise-like" id="ex-hierarchical-clustering-distance-matrix-3"><h4 class="heading"><span class="codenumber">(a)</span></h4>
+<div class="para" id="ex-hierarchical-clustering-distance-matrix-3-1-1">Use single linkage.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-distance-matrix-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-hierarchical-clustering-distance-matrix-3-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para" id="ex-hierarchical-clustering-distance-matrix-3-2-1">The sequence of fusions is:<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-distance-matrix-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="ex-hierarchical-clustering-distance-matrix-3-2-2">
+<ol class="decimal" id="ex-hierarchical-clustering-distance-matrix-3-2-2-1">
+<li id="ex-hierarchical-clustering-distance-matrix-3-2-2-1-1">
+<div class="para" id="ex-hierarchical-clustering-distance-matrix-3-2-2-1-1-1">
+<span class="process-math">\(C\)</span> and <span class="process-math">\(D\)</span> merge at height <span class="process-math">\(0.762\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-distance-matrix-3-2-2-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 1"><a tabindex="-1" href="#ex-hierarchical-clustering-distance-matrix-3-2-2-1-1" title="Copy heading and permalink for Item 1" aria-label="Copy heading and permalink for Item 1">🔗</a></div>
+</li>
+<li id="ex-hierarchical-clustering-distance-matrix-3-2-2-1-2">
+<div class="para" id="ex-hierarchical-clustering-distance-matrix-3-2-2-1-2-1">
+<span class="process-math">\(A\)</span> and <span class="process-math">\(B\)</span> merge at height <span class="process-math">\(0.854\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-distance-matrix-3-2-2-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 2"><a tabindex="-1" href="#ex-hierarchical-clustering-distance-matrix-3-2-2-1-2" title="Copy heading and permalink for Item 2" aria-label="Copy heading and permalink for Item 2">🔗</a></div>
+</li>
+<li id="ex-hierarchical-clustering-distance-matrix-3-2-2-1-3">
+<div class="para" id="ex-hierarchical-clustering-distance-matrix-3-2-2-1-3-1">
+<span class="process-math">\(E\)</span> and <span class="process-math">\(F\)</span> merge at height <span class="process-math">\(0.943\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-distance-matrix-3-2-2-1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 3"><a tabindex="-1" href="#ex-hierarchical-clustering-distance-matrix-3-2-2-1-3" title="Copy heading and permalink for Item 3" aria-label="Copy heading and permalink for Item 3">🔗</a></div>
+</li>
+<li id="ex-hierarchical-clustering-distance-matrix-3-2-2-1-4">
+<div class="para" id="ex-hierarchical-clustering-distance-matrix-3-2-2-1-4-1">
+<span class="process-math">\(\{C,D\}\)</span> and <span class="process-math">\(\{A,B\}\)</span> merge at height <span class="process-math">\(2.500\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-distance-matrix-3-2-2-1-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 4"><a tabindex="-1" href="#ex-hierarchical-clustering-distance-matrix-3-2-2-1-4" title="Copy heading and permalink for Item 4" aria-label="Copy heading and permalink for Item 4">🔗</a></div>
+</li>
+<li id="ex-hierarchical-clustering-distance-matrix-3-2-2-1-5">
+<div class="para" id="ex-hierarchical-clustering-distance-matrix-3-2-2-1-5-1">
+<span class="process-math">\(\{E,F\}\)</span> joins <span class="process-math">\(\{A,B,C,D\}\)</span> at height <span class="process-math">\(3.140\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-distance-matrix-3-2-2-1-5-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 5"><a tabindex="-1" href="#ex-hierarchical-clustering-distance-matrix-3-2-2-1-5" title="Copy heading and permalink for Item 5" aria-label="Copy heading and permalink for Item 5">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-distance-matrix-3-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 281.a.1"><a tabindex="-1" href="#ex-hierarchical-clustering-distance-matrix-3-2" title="Copy heading and permalink for Solution 281.a.1" aria-label="Copy heading and permalink for Solution 281.a.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 281.a"><a tabindex="-1" href="#ex-hierarchical-clustering-distance-matrix-3" title="Copy heading and permalink for Task 281.a" aria-label="Copy heading and permalink for Task 281.a">🔗</a></div>
+</article>
+<article class="task exercise-like" id="ex-hierarchical-clustering-distance-matrix-4"><h4 class="heading"><span class="codenumber">(b)</span></h4>
+<div class="para" id="ex-hierarchical-clustering-distance-matrix-4-1-1">Use complete linkage.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-distance-matrix-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-hierarchical-clustering-distance-matrix-4-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para" id="ex-hierarchical-clustering-distance-matrix-4-2-1">The sequence of fusions is:<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-distance-matrix-4-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="ex-hierarchical-clustering-distance-matrix-4-2-2">
+<ol class="decimal" id="ex-hierarchical-clustering-distance-matrix-4-2-2-1">
+<li id="ex-hierarchical-clustering-distance-matrix-4-2-2-1-1">
+<div class="para" id="ex-hierarchical-clustering-distance-matrix-4-2-2-1-1-1">
+<span class="process-math">\(C\)</span> and <span class="process-math">\(D\)</span> merge at height <span class="process-math">\(0.762\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-distance-matrix-4-2-2-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 1"><a tabindex="-1" href="#ex-hierarchical-clustering-distance-matrix-4-2-2-1-1" title="Copy heading and permalink for Item 1" aria-label="Copy heading and permalink for Item 1">🔗</a></div>
+</li>
+<li id="ex-hierarchical-clustering-distance-matrix-4-2-2-1-2">
+<div class="para" id="ex-hierarchical-clustering-distance-matrix-4-2-2-1-2-1">
+<span class="process-math">\(A\)</span> and <span class="process-math">\(B\)</span> merge at height <span class="process-math">\(0.854\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-distance-matrix-4-2-2-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 2"><a tabindex="-1" href="#ex-hierarchical-clustering-distance-matrix-4-2-2-1-2" title="Copy heading and permalink for Item 2" aria-label="Copy heading and permalink for Item 2">🔗</a></div>
+</li>
+<li id="ex-hierarchical-clustering-distance-matrix-4-2-2-1-3">
+<div class="para" id="ex-hierarchical-clustering-distance-matrix-4-2-2-1-3-1">
+<span class="process-math">\(E\)</span> and <span class="process-math">\(F\)</span> merge at height <span class="process-math">\(0.943\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-distance-matrix-4-2-2-1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 3"><a tabindex="-1" href="#ex-hierarchical-clustering-distance-matrix-4-2-2-1-3" title="Copy heading and permalink for Item 3" aria-label="Copy heading and permalink for Item 3">🔗</a></div>
+</li>
+<li id="ex-hierarchical-clustering-distance-matrix-4-2-2-1-4">
+<div class="para" id="ex-hierarchical-clustering-distance-matrix-4-2-2-1-4-1">
+<span class="process-math">\(\{C,D\}\)</span> and <span class="process-math">\(\{E,F\}\)</span> merge at height <span class="process-math">\(3.785\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-distance-matrix-4-2-2-1-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 4"><a tabindex="-1" href="#ex-hierarchical-clustering-distance-matrix-4-2-2-1-4" title="Copy heading and permalink for Item 4" aria-label="Copy heading and permalink for Item 4">🔗</a></div>
+</li>
+<li id="ex-hierarchical-clustering-distance-matrix-4-2-2-1-5">
+<div class="para" id="ex-hierarchical-clustering-distance-matrix-4-2-2-1-5-1">
+<span class="process-math">\(\{A,B\}\)</span> joins <span class="process-math">\(\{C,D,E,F\}\)</span> at height <span class="process-math">\(6.576\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-distance-matrix-4-2-2-1-5-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 5"><a tabindex="-1" href="#ex-hierarchical-clustering-distance-matrix-4-2-2-1-5" title="Copy heading and permalink for Item 5" aria-label="Copy heading and permalink for Item 5">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-distance-matrix-4-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 281.b.1"><a tabindex="-1" href="#ex-hierarchical-clustering-distance-matrix-4-2" title="Copy heading and permalink for Solution 281.b.1" aria-label="Copy heading and permalink for Solution 281.b.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 281.b"><a tabindex="-1" href="#ex-hierarchical-clustering-distance-matrix-4" title="Copy heading and permalink for Task 281.b" aria-label="Copy heading and permalink for Task 281.b">🔗</a></div>
+</article>
+<article class="task exercise-like" id="ex-hierarchical-clustering-distance-matrix-5"><h4 class="heading"><span class="codenumber">(c)</span></h4>
+<div class="para" id="ex-hierarchical-clustering-distance-matrix-5-1-1">Use average linkage.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-distance-matrix-5-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-hierarchical-clustering-distance-matrix-5-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para" id="ex-hierarchical-clustering-distance-matrix-5-2-1">The sequence of fusions is:<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-distance-matrix-5-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="ex-hierarchical-clustering-distance-matrix-5-2-2">
+<ol class="decimal" id="ex-hierarchical-clustering-distance-matrix-5-2-2-1">
+<li id="ex-hierarchical-clustering-distance-matrix-5-2-2-1-1">
+<div class="para" id="ex-hierarchical-clustering-distance-matrix-5-2-2-1-1-1">
+<span class="process-math">\(C\)</span> and <span class="process-math">\(D\)</span> merge at height <span class="process-math">\(0.762\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-distance-matrix-5-2-2-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 1"><a tabindex="-1" href="#ex-hierarchical-clustering-distance-matrix-5-2-2-1-1" title="Copy heading and permalink for Item 1" aria-label="Copy heading and permalink for Item 1">🔗</a></div>
+</li>
+<li id="ex-hierarchical-clustering-distance-matrix-5-2-2-1-2">
+<div class="para" id="ex-hierarchical-clustering-distance-matrix-5-2-2-1-2-1">
+<span class="process-math">\(A\)</span> and <span class="process-math">\(B\)</span> merge at height <span class="process-math">\(0.854\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-distance-matrix-5-2-2-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 2"><a tabindex="-1" href="#ex-hierarchical-clustering-distance-matrix-5-2-2-1-2" title="Copy heading and permalink for Item 2" aria-label="Copy heading and permalink for Item 2">🔗</a></div>
+</li>
+<li id="ex-hierarchical-clustering-distance-matrix-5-2-2-1-3">
+<div class="para" id="ex-hierarchical-clustering-distance-matrix-5-2-2-1-3-1">
+<span class="process-math">\(E\)</span> and <span class="process-math">\(F\)</span> merge at height <span class="process-math">\(0.943\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-distance-matrix-5-2-2-1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 3"><a tabindex="-1" href="#ex-hierarchical-clustering-distance-matrix-5-2-2-1-3" title="Copy heading and permalink for Item 3" aria-label="Copy heading and permalink for Item 3">🔗</a></div>
+</li>
+<li id="ex-hierarchical-clustering-distance-matrix-5-2-2-1-4">
+<div class="para" id="ex-hierarchical-clustering-distance-matrix-5-2-2-1-4-1">
+<span class="process-math">\(\{C,D\}\)</span> and <span class="process-math">\(\{A,B\}\)</span> merge at height <span class="process-math">\(3.289\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-distance-matrix-5-2-2-1-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 4"><a tabindex="-1" href="#ex-hierarchical-clustering-distance-matrix-5-2-2-1-4" title="Copy heading and permalink for Item 4" aria-label="Copy heading and permalink for Item 4">🔗</a></div>
+</li>
+<li id="ex-hierarchical-clustering-distance-matrix-5-2-2-1-5">
+<div class="para" id="ex-hierarchical-clustering-distance-matrix-5-2-2-1-5-1">
+<span class="process-math">\(\{E,F\}\)</span> joins <span class="process-math">\(\{A,B,C,D\}\)</span> at height <span class="process-math">\(4.653\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-distance-matrix-5-2-2-1-5-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 5"><a tabindex="-1" href="#ex-hierarchical-clustering-distance-matrix-5-2-2-1-5" title="Copy heading and permalink for Item 5" aria-label="Copy heading and permalink for Item 5">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-distance-matrix-5-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 281.c.1"><a tabindex="-1" href="#ex-hierarchical-clustering-distance-matrix-5-2" title="Copy heading and permalink for Solution 281.c.1" aria-label="Copy heading and permalink for Solution 281.c.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 281.c"><a tabindex="-1" href="#ex-hierarchical-clustering-distance-matrix-5" title="Copy heading and permalink for Task 281.c" aria-label="Copy heading and permalink for Task 281.c">🔗</a></div>
+</article>
+<article class="task exercise-like" id="ex-hierarchical-clustering-distance-matrix-6"><h4 class="heading"><span class="codenumber">(d)</span></h4>
+<div class="para" id="ex-hierarchical-clustering-distance-matrix-6-1-1">Use centroid linkage.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-distance-matrix-6-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-hierarchical-clustering-distance-matrix-6-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para" id="ex-hierarchical-clustering-distance-matrix-6-2-1">The sequence of fusions is:<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-distance-matrix-6-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="ex-hierarchical-clustering-distance-matrix-6-2-2">
+<ol class="decimal" id="ex-hierarchical-clustering-distance-matrix-6-2-2-1">
+<li id="ex-hierarchical-clustering-distance-matrix-6-2-2-1-1">
+<div class="para" id="ex-hierarchical-clustering-distance-matrix-6-2-2-1-1-1">
+<span class="process-math">\(C\)</span> and <span class="process-math">\(D\)</span> merge at height <span class="process-math">\(0.762\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-distance-matrix-6-2-2-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 1"><a tabindex="-1" href="#ex-hierarchical-clustering-distance-matrix-6-2-2-1-1" title="Copy heading and permalink for Item 1" aria-label="Copy heading and permalink for Item 1">🔗</a></div>
+</li>
+<li id="ex-hierarchical-clustering-distance-matrix-6-2-2-1-2">
+<div class="para" id="ex-hierarchical-clustering-distance-matrix-6-2-2-1-2-1">
+<span class="process-math">\(A\)</span> and <span class="process-math">\(B\)</span> merge at height <span class="process-math">\(0.854\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-distance-matrix-6-2-2-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 2"><a tabindex="-1" href="#ex-hierarchical-clustering-distance-matrix-6-2-2-1-2" title="Copy heading and permalink for Item 2" aria-label="Copy heading and permalink for Item 2">🔗</a></div>
+</li>
+<li id="ex-hierarchical-clustering-distance-matrix-6-2-2-1-3">
+<div class="para" id="ex-hierarchical-clustering-distance-matrix-6-2-2-1-3-1">
+<span class="process-math">\(E\)</span> and <span class="process-math">\(F\)</span> merge at height <span class="process-math">\(0.943\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-distance-matrix-6-2-2-1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 3"><a tabindex="-1" href="#ex-hierarchical-clustering-distance-matrix-6-2-2-1-3" title="Copy heading and permalink for Item 3" aria-label="Copy heading and permalink for Item 3">🔗</a></div>
+</li>
+<li id="ex-hierarchical-clustering-distance-matrix-6-2-2-1-4">
+<div class="para" id="ex-hierarchical-clustering-distance-matrix-6-2-2-1-4-1">
+<span class="process-math">\(\{C,D\}\)</span> and <span class="process-math">\(\{A,B\}\)</span> merge at height <span class="process-math">\(3.287\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-distance-matrix-6-2-2-1-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 4"><a tabindex="-1" href="#ex-hierarchical-clustering-distance-matrix-6-2-2-1-4" title="Copy heading and permalink for Item 4" aria-label="Copy heading and permalink for Item 4">🔗</a></div>
+</li>
+<li id="ex-hierarchical-clustering-distance-matrix-6-2-2-1-5">
+<div class="para" id="ex-hierarchical-clustering-distance-matrix-6-2-2-1-5-1">
+<span class="process-math">\(\{E,F\}\)</span> joins <span class="process-math">\(\{A,B,C,D\}\)</span> at height <span class="process-math">\(4.498\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-distance-matrix-6-2-2-1-5-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 5"><a tabindex="-1" href="#ex-hierarchical-clustering-distance-matrix-6-2-2-1-5" title="Copy heading and permalink for Item 5" aria-label="Copy heading and permalink for Item 5">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-distance-matrix-6-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 281.d.1"><a tabindex="-1" href="#ex-hierarchical-clustering-distance-matrix-6-2" title="Copy heading and permalink for Solution 281.d.1" aria-label="Copy heading and permalink for Solution 281.d.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 281.d"><a tabindex="-1" href="#ex-hierarchical-clustering-distance-matrix-6" title="Copy heading and permalink for Task 281.d" aria-label="Copy heading and permalink for Task 281.d">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Checkpoint 281: Clustering: Dendrogram from a Dissimilarity Matrix"><a tabindex="-1" href="#ex-hierarchical-clustering-distance-matrix" title="Copy heading and permalink for Checkpoint 281: Clustering: Dendrogram from a Dissimilarity Matrix" aria-label="Copy heading and permalink for Checkpoint 281: Clustering: Dendrogram from a Dissimilarity Matrix">🔗</a></div>
+</article></details>
+<details id="ex-hierarchical-clustering-from-scatter-plot" class="exercise exercise-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Checkpoint</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">284</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Clustering: Dendrogram from Scatter Plot.</span>
+</h3></summary>
+<article class="exercise exercise-like knowl__content">
+<div class="introduction" id="ex-hierarchical-clustering-from-scatter-plot-2">
+<div class="para" id="ex-hierarchical-clustering-from-scatter-plot-2-1">Consider the following scatter plot of eight data points labeled A through G in a two-feature space. Using the Euclidean distance as the dissimilarity measure, construct the full agglomerative hierarchical clustering dendrogram for each of the following linkage methods. Label the data points and indicate the height of every fusion in your dendrogram.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-from-scatter-plot-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="image-box" style="width: 100%; margin-left: 0%; margin-right: 0%;"><img src="external/figures/construct_dendrogram_from_scatter_plot.svg" role="img" class="contained" alt="A scatter plot of eight data points labeled A through G in a two-feature space."></div>
+</div>
+<article class="task exercise-like" id="ex-hierarchical-clustering-from-scatter-plot-3"><h4 class="heading"><span class="codenumber">(a)</span></h4>
+<div class="para" id="ex-hierarchical-clustering-from-scatter-plot-3-1-1">Single linkage.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-from-scatter-plot-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 284.a"><a tabindex="-1" href="#ex-hierarchical-clustering-from-scatter-plot-3" title="Copy heading and permalink for Task 284.a" aria-label="Copy heading and permalink for Task 284.a">🔗</a></div>
+</article>
+<article class="task exercise-like" id="ex-hierarchical-clustering-from-scatter-plot-4"><h4 class="heading"><span class="codenumber">(b)</span></h4>
+<div class="para" id="ex-hierarchical-clustering-from-scatter-plot-4-1-1">Complete linkage.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-from-scatter-plot-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 284.b"><a tabindex="-1" href="#ex-hierarchical-clustering-from-scatter-plot-4" title="Copy heading and permalink for Task 284.b" aria-label="Copy heading and permalink for Task 284.b">🔗</a></div>
+</article>
+<article class="task exercise-like" id="ex-hierarchical-clustering-from-scatter-plot-5"><h4 class="heading"><span class="codenumber">(c)</span></h4>
+<div class="para" id="ex-hierarchical-clustering-from-scatter-plot-5-1-1">Average linkage.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-from-scatter-plot-5-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 284.c"><a tabindex="-1" href="#ex-hierarchical-clustering-from-scatter-plot-5" title="Copy heading and permalink for Task 284.c" aria-label="Copy heading and permalink for Task 284.c">🔗</a></div>
+</article>
+<article class="task exercise-like" id="ex-hierarchical-clustering-from-scatter-plot-6"><h4 class="heading"><span class="codenumber">(d)</span></h4>
+<div class="para" id="ex-hierarchical-clustering-from-scatter-plot-6-1-1">Centroid linkage.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-from-scatter-plot-6-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 284.d"><a tabindex="-1" href="#ex-hierarchical-clustering-from-scatter-plot-6" title="Copy heading and permalink for Task 284.d" aria-label="Copy heading and permalink for Task 284.d">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Checkpoint 284: Clustering: Dendrogram from Scatter Plot"><a tabindex="-1" href="#ex-hierarchical-clustering-from-scatter-plot" title="Copy heading and permalink for Checkpoint 284: Clustering: Dendrogram from Scatter Plot" aria-label="Copy heading and permalink for Checkpoint 284: Clustering: Dendrogram from Scatter Plot">🔗</a></div>
+</article></details>
+<details id="ex-hierarchical-clustering-manhattan" class="exercise exercise-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Checkpoint</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">285</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Clustering: Manhattan Distance as similarity measure.</span>
+</h3></summary>
+<article class="exercise exercise-like knowl__content">
+<div class="introduction" id="ex-hierarchical-clustering-manhattan-2">
+<div class="para" id="ex-hierarchical-clustering-manhattan-2-1">Consider six observations in the plane, labeled <span class="process-math">\(A\text{,}\)</span> <span class="process-math">\(B\text{,}\)</span> <span class="process-math">\(C\text{,}\)</span> <span class="process-math">\(D\text{,}\)</span> <span class="process-math">\(E\text{,}\)</span> and <span class="process-math">\(F\text{,}\)</span> with coordinates given below:<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-manhattan-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<figure class="table table-like" id="tab-planar-observations-manhattan"><figcaption><span class="type">Table</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">286<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Planar observations<div class="autopermalink" aria-hidden="true" data-description="Table 286: Planar observations"><a tabindex="-1" href="#tab-planar-observations-manhattan" title="Copy heading and permalink for Table 286: Planar observations" aria-label="Copy heading and permalink for Table 286: Planar observations">🔗</a></div></figcaption><div class="tabular-box natural-width"><table class="tabular">
+<tr>
+<td class="l m b0 r0 l0 t0 lines">Observation</td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(x_1\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(x_2\)</span></td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines">A</td>
+<td class="l m b0 r0 l0 t0 lines">0.0</td>
+<td class="l m b0 r0 l0 t0 lines">0.0</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines">B</td>
+<td class="l m b0 r0 l0 t0 lines">0.8</td>
+<td class="l m b0 r0 l0 t0 lines">0.3</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines">C</td>
+<td class="l m b0 r0 l0 t0 lines">2.8</td>
+<td class="l m b0 r0 l0 t0 lines">1.8</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines">D</td>
+<td class="l m b0 r0 l0 t0 lines">3.5</td>
+<td class="l m b0 r0 l0 t0 lines">2.1</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines">E</td>
+<td class="l m b0 r0 l0 t0 lines">6.0</td>
+<td class="l m b0 r0 l0 t0 lines">0.2</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines">F</td>
+<td class="l m b0 r0 l0 t0 lines">6.5</td>
+<td class="l m b0 r0 l0 t0 lines">1.0</td>
+</tr>
+</table></div>
+</figure>
+<div class="para logical" id="ex-hierarchical-clustering-manhattan-2-3">
+<div class="para">Instead of Euclidean distance, use the Manhattan distance, defined by</div>
+<div class="displaymath process-math" id="ex-hierarchical-clustering-manhattan-2-3-1">
+\begin{equation*}
+d_1(P,Q)=|x_{P,1}-x_{Q,1}|+|x_{P,2}-x_{Q,2}|.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-manhattan-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="ex-hierarchical-clustering-manhattan-2-4">The resulting pairwise dissimilarity matrix is:<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-manhattan-2-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<figure class="table table-like" id="tab-manhattan-distance-matrix"><figcaption><span class="type">Table</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">287<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Pairwise Manhattan distance matrix<div class="autopermalink" aria-hidden="true" data-description="Table 287: Pairwise Manhattan distance matrix"><a tabindex="-1" href="#tab-manhattan-distance-matrix" title="Copy heading and permalink for Table 287: Pairwise Manhattan distance matrix" aria-label="Copy heading and permalink for Table 287: Pairwise Manhattan distance matrix">🔗</a></div></figcaption><div class="tabular-box natural-width"><table class="tabular">
+<tr>
+<td class="l m b0 r0 l0 t0 lines">Observation</td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(A\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(B\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(C\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(D\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(E\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(F\)</span></td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(A\)</span></td>
+<td class="l m b0 r0 l0 t0 lines">0</td>
+<td class="l m b0 r0 l0 t0 lines">1.1</td>
+<td class="l m b0 r0 l0 t0 lines">4.6</td>
+<td class="l m b0 r0 l0 t0 lines">5.6</td>
+<td class="l m b0 r0 l0 t0 lines">6.2</td>
+<td class="l m b0 r0 l0 t0 lines">7.5</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(B\)</span></td>
+<td class="l m b0 r0 l0 t0 lines">1.1</td>
+<td class="l m b0 r0 l0 t0 lines">0</td>
+<td class="l m b0 r0 l0 t0 lines">3.5</td>
+<td class="l m b0 r0 l0 t0 lines">4.5</td>
+<td class="l m b0 r0 l0 t0 lines">5.3</td>
+<td class="l m b0 r0 l0 t0 lines">6.4</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(C\)</span></td>
+<td class="l m b0 r0 l0 t0 lines">4.6</td>
+<td class="l m b0 r0 l0 t0 lines">3.5</td>
+<td class="l m b0 r0 l0 t0 lines">0</td>
+<td class="l m b0 r0 l0 t0 lines">1.0</td>
+<td class="l m b0 r0 l0 t0 lines">4.8</td>
+<td class="l m b0 r0 l0 t0 lines">4.5</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(D\)</span></td>
+<td class="l m b0 r0 l0 t0 lines">5.6</td>
+<td class="l m b0 r0 l0 t0 lines">4.5</td>
+<td class="l m b0 r0 l0 t0 lines">1.0</td>
+<td class="l m b0 r0 l0 t0 lines">0</td>
+<td class="l m b0 r0 l0 t0 lines">4.4</td>
+<td class="l m b0 r0 l0 t0 lines">4.1</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(E\)</span></td>
+<td class="l m b0 r0 l0 t0 lines">6.2</td>
+<td class="l m b0 r0 l0 t0 lines">5.3</td>
+<td class="l m b0 r0 l0 t0 lines">4.8</td>
+<td class="l m b0 r0 l0 t0 lines">4.4</td>
+<td class="l m b0 r0 l0 t0 lines">0</td>
+<td class="l m b0 r0 l0 t0 lines">1.3</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(F\)</span></td>
+<td class="l m b0 r0 l0 t0 lines">7.5</td>
+<td class="l m b0 r0 l0 t0 lines">6.4</td>
+<td class="l m b0 r0 l0 t0 lines">4.5</td>
+<td class="l m b0 r0 l0 t0 lines">4.1</td>
+<td class="l m b0 r0 l0 t0 lines">1.3</td>
+<td class="l m b0 r0 l0 t0 lines">0</td>
+</tr>
+</table></div>
+</figure>
+<div class="para" id="ex-hierarchical-clustering-manhattan-2-6">For each linkage method below, construct the full dendrogram. Show the sequence of fusions and label the dissimilarity height at which each fusion occurs. For centroid linkage, use the Manhattan distance between the coordinate-wise centroids of the clusters.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-manhattan-2-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+<article class="task exercise-like" id="ex-hierarchical-clustering-manhattan-3"><h4 class="heading"><span class="codenumber">(a)</span></h4>
+<div class="para" id="ex-hierarchical-clustering-manhattan-3-1-1">Use single linkage.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-manhattan-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-hierarchical-clustering-manhattan-3-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para" id="ex-hierarchical-clustering-manhattan-3-2-1">The sequence of fusions is:<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-manhattan-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="ex-hierarchical-clustering-manhattan-3-2-2">
+<span class="process-math">\(C\)</span> and <span class="process-math">\(D\)</span> merge at height <span class="process-math">\(1.0\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-manhattan-3-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="ex-hierarchical-clustering-manhattan-3-2-3">
+<span class="process-math">\(A\)</span> and <span class="process-math">\(B\)</span> merge at height <span class="process-math">\(1.1\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-manhattan-3-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="ex-hierarchical-clustering-manhattan-3-2-4">
+<span class="process-math">\(E\)</span> and <span class="process-math">\(F\)</span> merge at height <span class="process-math">\(1.3\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-manhattan-3-2-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="ex-hierarchical-clustering-manhattan-3-2-5">The clusters <span class="process-math">\(\{A,B\}\)</span> and <span class="process-math">\(\{C,D\}\)</span> merge at height <span class="process-math">\(3.5\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-manhattan-3-2-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="ex-hierarchical-clustering-manhattan-3-2-6">Finally, <span class="process-math">\(\{A,B,C,D\}\)</span> and <span class="process-math">\(\{E,F\}\)</span> merge at height <span class="process-math">\(4.1\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-manhattan-3-2-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 285.a.1"><a tabindex="-1" href="#ex-hierarchical-clustering-manhattan-3-2" title="Copy heading and permalink for Solution 285.a.1" aria-label="Copy heading and permalink for Solution 285.a.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 285.a"><a tabindex="-1" href="#ex-hierarchical-clustering-manhattan-3" title="Copy heading and permalink for Task 285.a" aria-label="Copy heading and permalink for Task 285.a">🔗</a></div>
+</article>
+<article class="task exercise-like" id="ex-hierarchical-clustering-manhattan-4"><h4 class="heading"><span class="codenumber">(b)</span></h4>
+<div class="para" id="ex-hierarchical-clustering-manhattan-4-1-1">Use complete linkage.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-manhattan-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-hierarchical-clustering-manhattan-4-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para" id="ex-hierarchical-clustering-manhattan-4-2-1">The sequence of fusions is:<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-manhattan-4-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="ex-hierarchical-clustering-manhattan-4-2-2">
+<span class="process-math">\(C\)</span> and <span class="process-math">\(D\)</span> merge at height <span class="process-math">\(1.0\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-manhattan-4-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="ex-hierarchical-clustering-manhattan-4-2-3">
+<span class="process-math">\(A\)</span> and <span class="process-math">\(B\)</span> merge at height <span class="process-math">\(1.1\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-manhattan-4-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="ex-hierarchical-clustering-manhattan-4-2-4">
+<span class="process-math">\(E\)</span> and <span class="process-math">\(F\)</span> merge at height <span class="process-math">\(1.3\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-manhattan-4-2-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="ex-hierarchical-clustering-manhattan-4-2-5">The clusters <span class="process-math">\(\{C,D\}\)</span> and <span class="process-math">\(\{E,F\}\)</span> merge at height <span class="process-math">\(4.8\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-manhattan-4-2-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="ex-hierarchical-clustering-manhattan-4-2-6">Finally, <span class="process-math">\(\{A,B\}\)</span> and <span class="process-math">\(\{C,D,E,F\}\)</span> merge at height <span class="process-math">\(7.5\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-manhattan-4-2-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 285.b.1"><a tabindex="-1" href="#ex-hierarchical-clustering-manhattan-4-2" title="Copy heading and permalink for Solution 285.b.1" aria-label="Copy heading and permalink for Solution 285.b.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 285.b"><a tabindex="-1" href="#ex-hierarchical-clustering-manhattan-4" title="Copy heading and permalink for Task 285.b" aria-label="Copy heading and permalink for Task 285.b">🔗</a></div>
+</article>
+<article class="task exercise-like" id="ex-hierarchical-clustering-manhattan-5"><h4 class="heading"><span class="codenumber">(c)</span></h4>
+<div class="para" id="ex-hierarchical-clustering-manhattan-5-1-1">Use average linkage.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-manhattan-5-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-hierarchical-clustering-manhattan-5-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para" id="ex-hierarchical-clustering-manhattan-5-2-1">The sequence of fusions is:<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-manhattan-5-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="ex-hierarchical-clustering-manhattan-5-2-2">
+<span class="process-math">\(C\)</span> and <span class="process-math">\(D\)</span> merge at height <span class="process-math">\(1.0\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-manhattan-5-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="ex-hierarchical-clustering-manhattan-5-2-3">
+<span class="process-math">\(A\)</span> and <span class="process-math">\(B\)</span> merge at height <span class="process-math">\(1.1\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-manhattan-5-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="ex-hierarchical-clustering-manhattan-5-2-4">
+<span class="process-math">\(E\)</span> and <span class="process-math">\(F\)</span> merge at height <span class="process-math">\(1.3\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-manhattan-5-2-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="ex-hierarchical-clustering-manhattan-5-2-5">
+<div class="para">The clusters <span class="process-math">\(\{A,B\}\)</span> and <span class="process-math">\(\{C,D\}\)</span> merge at height <span class="process-math">\(4.55\text{,}\)</span> since the average of their four pairwise distances is</div>
+<div class="displaymath process-math" id="ex-hierarchical-clustering-manhattan-5-2-5-4">
+\begin{equation*}
+\frac{4.6+5.6+3.5+4.5}{4}=4.55.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-manhattan-5-2-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="ex-hierarchical-clustering-manhattan-5-2-6">Finally, <span class="process-math">\(\{A,B,C,D\}\)</span> and <span class="process-math">\(\{E,F\}\)</span> merge at height <span class="process-math">\(6.4625\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-manhattan-5-2-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 285.c.1"><a tabindex="-1" href="#ex-hierarchical-clustering-manhattan-5-2" title="Copy heading and permalink for Solution 285.c.1" aria-label="Copy heading and permalink for Solution 285.c.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 285.c"><a tabindex="-1" href="#ex-hierarchical-clustering-manhattan-5" title="Copy heading and permalink for Task 285.c" aria-label="Copy heading and permalink for Task 285.c">🔗</a></div>
+</article>
+<article class="task exercise-like" id="ex-hierarchical-clustering-manhattan-6"><h4 class="heading"><span class="codenumber">(d)</span></h4>
+<div class="para" id="ex-hierarchical-clustering-manhattan-6-1-1">Use centroid linkage.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-manhattan-6-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-hierarchical-clustering-manhattan-6-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para" id="ex-hierarchical-clustering-manhattan-6-2-1">The sequence of fusions is:<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-manhattan-6-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="ex-hierarchical-clustering-manhattan-6-2-2">
+<span class="process-math">\(C\)</span> and <span class="process-math">\(D\)</span> merge at height <span class="process-math">\(1.0\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-manhattan-6-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="ex-hierarchical-clustering-manhattan-6-2-3">
+<span class="process-math">\(A\)</span> and <span class="process-math">\(B\)</span> merge at height <span class="process-math">\(1.1\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-manhattan-6-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="ex-hierarchical-clustering-manhattan-6-2-4">
+<span class="process-math">\(E\)</span> and <span class="process-math">\(F\)</span> merge at height <span class="process-math">\(1.3\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-manhattan-6-2-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="ex-hierarchical-clustering-manhattan-6-2-5">
+<div class="para">The centroids of the clusters <span class="process-math">\(\{C,D\}\)</span> and <span class="process-math">\(\{E,F\}\)</span> are <span class="process-math">\((3.15,1.95)\)</span> and <span class="process-math">\((6.25,0.6)\text{,}\)</span> respectively. Their Manhattan distance is</div>
+<div class="displaymath process-math" id="ex-hierarchical-clustering-manhattan-6-2-5-5">
+\begin{equation*}
+|6.25-3.15|+|0.6-1.95|=4.45.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-manhattan-6-2-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="ex-hierarchical-clustering-manhattan-6-2-6">Thus, <span class="process-math">\(\{C,D\}\)</span> and <span class="process-math">\(\{E,F\}\)</span> merge at height <span class="process-math">\(4.45\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-manhattan-6-2-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="ex-hierarchical-clustering-manhattan-6-2-7">
+<div class="para">The centroid of <span class="process-math">\(\{C,D,E,F\}\)</span> is <span class="process-math">\((4.7,1.275)\text{,}\)</span> while the centroid of <span class="process-math">\(\{A,B\}\)</span> is <span class="process-math">\((0.4,0.15)\text{.}\)</span> Their Manhattan distance is</div>
+<div class="displaymath process-math" id="ex-hierarchical-clustering-manhattan-6-2-7-5">
+\begin{equation*}
+|4.7-0.4|+|1.275-0.15|=5.425.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-manhattan-6-2-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="ex-hierarchical-clustering-manhattan-6-2-8">Finally, <span class="process-math">\(\{A,B\}\)</span> and <span class="process-math">\(\{C,D,E,F\}\)</span> merge at height <span class="process-math">\(5.425\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hierarchical-clustering-manhattan-6-2-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 285.d.1"><a tabindex="-1" href="#ex-hierarchical-clustering-manhattan-6-2" title="Copy heading and permalink for Solution 285.d.1" aria-label="Copy heading and permalink for Solution 285.d.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 285.d"><a tabindex="-1" href="#ex-hierarchical-clustering-manhattan-6" title="Copy heading and permalink for Task 285.d" aria-label="Copy heading and permalink for Task 285.d">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Checkpoint 285: Clustering: Manhattan Distance as similarity measure"><a tabindex="-1" href="#ex-hierarchical-clustering-manhattan" title="Copy heading and permalink for Checkpoint 285: Clustering: Manhattan Distance as similarity measure" aria-label="Copy heading and permalink for Checkpoint 285: Clustering: Manhattan Distance as similarity measure">🔗</a></div>
 </article></details><div class="autopermalink" aria-hidden="true" data-description="Subsection: Exam 3 practice problems"><a tabindex="-1" href="#exam3-practice-problems" title="Copy heading and permalink for Subsection: Exam 3 practice problems" aria-label="Copy heading and permalink for Subsection: Exam 3 practice problems">🔗</a></div>
 </section><div class="autopermalink" aria-hidden="true" data-description="Section: Exam 3 study guide"><a tabindex="-1" href="#exam3-study-guide" title="Copy heading and permalink for Section: Exam 3 study guide" aria-label="Copy heading and permalink for Section: Exam 3 study guide">🔗</a></div>
 </section>

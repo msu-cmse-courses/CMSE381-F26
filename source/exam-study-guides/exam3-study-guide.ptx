@@ -1995,6 +1995,499 @@ For regression, use the RSS splitting error.
 </task>
 </exercise>
 
+<exercise xml:id="ex-hierarchical-clustering-linkage">
+  <title>Clustering: Dendrograms from data points</title>
+  <introduction>
+    <p>
+      Consider the following eight observations in the plane:
+      <m>A=(0,0)</m>,
+      <m>B=(0.8,0.4)</m>,
+      <m>C=(1.5,0)</m>,
+      <m>D=(0.2,1)</m>,
+      <m>E=(4,0)</m>,
+      <m>F=(0.8,0.2)</m>,
+      <m>G=(5.5,0.4)</m>, and
+      <m>H=(0.6,1)</m>.
+    </p>
+    <p>
+      Using the Euclidean distance as the dissimilarity measure, perform
+      agglomerative hierarchical clustering and sketch the full dendrogram
+      for each of the following linkage methods. Label the height of every
+      fusion in your dendrogram.
+    </p>
+  </introduction>
+
+  <task>
+    <statement>
+      <p>Use single linkage.</p>
+    </statement>
+    <solution>
+      <p>The sequence of fusions and their corresponding heights is:</p>
+      <p>
+        <ol>
+          <li><p><m>B</m> and <m>F</m> merge at height <m>0.200</m>.</p></li>
+          <li><p><m>D</m> and <m>H</m> merge at height <m>0.400</m>.</p></li>
+          <li><p><m>\{B,F\}</m> and <m>\{D,H\}</m> merge at height <m>0.632</m>.</p></li>
+          <li><p><m>C</m> joins <m>\{B,D,F,H\}</m> at height <m>0.728</m>.</p></li>
+          <li><p><m>A</m> joins <m>\{B,C,D,F,H\}</m> at height <m>0.825</m>.</p></li>
+          <li><p><m>E</m> and <m>G</m> merge at height <m>1.552</m>.</p></li>
+          <li><p><m>\{A,B,C,D,F,H\}</m> and <m>\{E,G\}</m> merge at height <m>2.500</m>.</p></li>
+        </ol>
+      </p>
+    </solution>
+  </task>
+
+  <task>
+    <statement>
+      <p>Use complete linkage.</p>
+    </statement>
+    <solution>
+      <p>The sequence of fusions and their corresponding heights is:</p>
+      <p>
+        <ol>
+          <li><p><m>B</m> and <m>F</m> merge at height <m>0.200</m>.</p></li>
+          <li><p><m>D</m> and <m>H</m> merge at height <m>0.400</m>.</p></li>
+          <li><p><m>C</m> joins <m>\{B,F\}</m> at height <m>0.806</m>.</p></li>
+          <li><p><m>A</m> joins <m>\{D,H\}</m> at height <m>1.166</m>.</p></li>
+          <li><p><m>E</m> and <m>G</m> merge at height <m>1.552</m>.</p></li>
+          <li><p><m>\{C,B,F\}</m> and <m>\{A,D,H\}</m> merge at height <m>1.640</m>.</p></li>
+          <li><p><m>\{A,B,C,D,F,H\}</m> and <m>\{E,G\}</m> merge at height <m>5.515</m>.</p></li>
+        </ol>
+      </p>
+    </solution>
+  </task>
+
+  <task>
+    <statement>
+      <p>Use average linkage.</p>
+    </statement>
+    <solution>
+      <p>The sequence of fusions and their corresponding heights is:</p>
+      <p>
+        <ol>
+          <li><p><m>B</m> and <m>F</m> merge at height <m>0.200</m>.</p></li>
+          <li><p><m>D</m> and <m>H</m> merge at height <m>0.400</m>.</p></li>
+          <li><p><m>C</m> joins <m>\{B,F\}</m> at height <m>0.767</m>.</p></li>
+          <li><p><m>\{D,H\}</m> and <m>\{B,C,F\}</m> merge at height <m>1.049</m>.</p></li>
+          <li><p><m>A</m> joins <m>\{B,C,D,F,H\}</m> at height <m>1.081</m>.</p></li>
+          <li><p><m>E</m> and <m>G</m> merge at height <m>1.552</m>.</p></li>
+          <li><p><m>\{A,B,C,D,F,H\}</m> and <m>\{E,G\}</m> merge at height <m>4.134</m>.</p></li>
+        </ol>
+      </p>
+    </solution>
+  </task>
+
+  <task>
+    <statement>
+      <p>Use centroid linkage.</p>
+    </statement>
+    <solution>
+      <p>The sequence of fusions and their corresponding heights is:</p>
+      <p>
+        <ol>
+          <li><p><m>B</m> and <m>F</m> merge at height <m>0.200</m>.</p></li>
+          <li><p><m>D</m> and <m>H</m> merge at height <m>0.400</m>.</p></li>
+          <li><p><m>C</m> joins <m>\{B,F\}</m> at height <m>0.762</m>.</p></li>
+          <li><p><m>\{D,H\}</m> and <m>\{B,C,F\}</m> merge at height <m>1.020</m>.</p></li>
+          <li><p><m>A</m> joins <m>\{B,C,D,F,H\}</m> at height <m>0.937</m>.</p></li>
+          <li><p><m>E</m> and <m>G</m> merge at height <m>1.552</m>.</p></li>
+          <li><p><m>\{A,B,C,D,F,H\}</m> and <m>\{E,G\}</m> merge at height <m>4.107</m>.</p></li>
+        </ol>
+      </p>
+      <p>
+        Notice that an inversion occurs: the fifth fusion takes place at
+        height <m>0.937</m>, which is lower than the height of the preceding
+        fusion, <m>1.020</m>.
+      </p>
+    </solution>
+  </task>
+</exercise>
+
+<exercise xml:id="ex-hierarchical-clustering-distance-matrix">
+  <title>Clustering: Dendrogram from a Dissimilarity Matrix</title>
+  <introduction>
+    <p>
+      Consider six observations in the plane, labeled
+      <m>A</m>, <m>B</m>, <m>C</m>, <m>D</m>, <m>E</m>, and <m>F</m>,
+      with coordinates given below:
+    </p>
+    <table xml:id="tab-planar-observations">
+      <title>Planar observations</title>
+      <tabular>
+        <row>
+          <cell>Observation</cell>
+          <cell><m>x_1</m></cell>
+          <cell><m>x_2</m></cell>
+        </row>
+        <row><cell>A</cell><cell>0.0</cell><cell>0.0</cell></row>
+        <row><cell>B</cell><cell>0.8</cell><cell>0.3</cell></row>
+        <row><cell>C</cell><cell>2.8</cell><cell>1.8</cell></row>
+        <row><cell>D</cell><cell>3.5</cell><cell>2.1</cell></row>
+        <row><cell>E</cell><cell>6.0</cell><cell>0.2</cell></row>
+        <row><cell>F</cell><cell>6.5</cell><cell>1.0</cell></row>
+      </tabular>
+    </table>
+    <p>
+      The pairwise Euclidean distances between the observations are
+      provided in the following dissimilarity matrix:
+    </p>
+    <table xml:id="tab-euclidean-distance-matrix">
+      <title>Pairwise Euclidean distance matrix</title>
+      <tabular>
+        <row>
+          <cell><m>\text{Observation}</m></cell>
+          <cell><m>A</m></cell>
+          <cell><m>B</m></cell>
+          <cell><m>C</m></cell>
+          <cell><m>D</m></cell>
+          <cell><m>E</m></cell>
+          <cell><m>F</m></cell>
+        </row>
+        <row>
+          <cell><m>A</m></cell>
+          <cell>0</cell><cell>0.854</cell><cell>3.329</cell><cell>4.082</cell><cell>6.003</cell><cell>6.576</cell>
+        </row>
+        <row>
+          <cell><m>B</m></cell>
+          <cell>0.854</cell><cell>0</cell><cell>2.500</cell><cell>3.245</cell><cell>5.201</cell><cell>5.743</cell>
+        </row>
+        <row>
+          <cell><m>C</m></cell>
+          <cell>3.329</cell><cell>2.500</cell><cell>0</cell><cell>0.762</cell><cell>3.578</cell><cell>3.785</cell>
+        </row>
+        <row>
+          <cell><m>D</m></cell>
+          <cell>4.082</cell><cell>3.245</cell><cell>0.762</cell><cell>0</cell><cell>3.140</cell><cell>3.195</cell>
+        </row>
+        <row>
+          <cell><m>E</m></cell>
+          <cell>6.003</cell><cell>5.201</cell><cell>3.578</cell><cell>3.140</cell><cell>0</cell><cell>0.943</cell>
+        </row>
+        <row>
+          <cell><m>F</m></cell>
+          <cell>6.576</cell><cell>5.743</cell><cell>3.785</cell><cell>3.195</cell><cell>0.943</cell><cell>0</cell>
+        </row>
+      </tabular>
+    </table>
+    <p>
+      For each of the following linkage methods, construct the full
+      dendrogram using the given dissimilarity matrix. Show the sequence
+      of fusions and label the dissimilarity height at which each
+      fusion occurs.
+    </p>
+  </introduction>
+
+  <task>
+    <statement>
+      <p>Use single linkage.</p>
+    </statement>
+    <solution>
+      <p>The sequence of fusions is:</p>
+      <p>
+        <ol>
+          <li><p><m>C</m> and <m>D</m> merge at height <m>0.762</m>.</p></li>
+          <li><p><m>A</m> and <m>B</m> merge at height <m>0.854</m>.</p></li>
+          <li><p><m>E</m> and <m>F</m> merge at height <m>0.943</m>.</p></li>
+          <li><p><m>\{C,D\}</m> and <m>\{A,B\}</m> merge at height <m>2.500</m>.</p></li>
+          <li><p><m>\{E,F\}</m> joins <m>\{A,B,C,D\}</m> at height <m>3.140</m>.</p></li>
+        </ol>
+      </p>
+    </solution>
+  </task>
+
+  <task>
+    <statement>
+      <p>Use complete linkage.</p>
+    </statement>
+    <solution>
+      <p>The sequence of fusions is:</p>
+      <p>
+        <ol>
+          <li><p><m>C</m> and <m>D</m> merge at height <m>0.762</m>.</p></li>
+          <li><p><m>A</m> and <m>B</m> merge at height <m>0.854</m>.</p></li>
+          <li><p><m>E</m> and <m>F</m> merge at height <m>0.943</m>.</p></li>
+          <li><p><m>\{C,D\}</m> and <m>\{E,F\}</m> merge at height <m>3.785</m>.</p></li>
+          <li><p><m>\{A,B\}</m> joins <m>\{C,D,E,F\}</m> at height <m>6.576</m>.</p></li>
+        </ol>
+      </p>
+    </solution>
+  </task>
+
+  <task>
+    <statement>
+      <p>Use average linkage.</p>
+    </statement>
+    <solution>
+      <p>The sequence of fusions is:</p>
+      <p>
+        <ol>
+          <li><p><m>C</m> and <m>D</m> merge at height <m>0.762</m>.</p></li>
+          <li><p><m>A</m> and <m>B</m> merge at height <m>0.854</m>.</p></li>
+          <li><p><m>E</m> and <m>F</m> merge at height <m>0.943</m>.</p></li>
+          <li><p><m>\{C,D\}</m> and <m>\{A,B\}</m> merge at height <m>3.289</m>.</p></li>
+          <li><p><m>\{E,F\}</m> joins <m>\{A,B,C,D\}</m> at height <m>4.653</m>.</p></li>
+        </ol>
+      </p>
+    </solution>
+  </task>
+
+  <task>
+    <statement>
+      <p>Use centroid linkage.</p>
+    </statement>
+    <solution>
+      <p>The sequence of fusions is:</p>
+      <p>
+        <ol>
+          <li><p><m>C</m> and <m>D</m> merge at height <m>0.762</m>.</p></li>
+          <li><p><m>A</m> and <m>B</m> merge at height <m>0.854</m>.</p></li>
+          <li><p><m>E</m> and <m>F</m> merge at height <m>0.943</m>.</p></li>
+          <li><p><m>\{C,D\}</m> and <m>\{A,B\}</m> merge at height <m>3.287</m>.</p></li>
+          <li><p><m>\{E,F\}</m> joins <m>\{A,B,C,D\}</m> at height <m>4.498</m>.</p></li>
+        </ol>
+      </p>
+    </solution>
+  </task>
+</exercise>
+
+<exercise xml:id="ex-hierarchical-clustering-from-scatter-plot">
+  <title>Clustering: Dendrogram from Scatter Plot</title>
+  <introduction>
+    <p>
+      Consider the following scatter plot of eight data points labeled A through G in a two-feature space. Using the Euclidean distance as the dissimilarity measure, construct the full agglomerative hierarchical clustering dendrogram for each of the following linkage methods. Label the data points and indicate the height of every fusion in your dendrogram.
+    </p>
+      <image source="figures/construct_dendrogram_from_scatter_plot" width="100%">
+    <shortdescription>A scatter plot of eight data points labeled A through G in a two-feature space. </shortdescription>
+     </image>
+     <!-- Coordinates:
+     A(0,0)
+     B(0.8, 0.4)
+     C(1.5,0)
+     D(0.2,1)
+     E(4,0)
+     F(0.8,0.2)
+     G(5.5,0.4)
+     H(0.6,1) -->
+  </introduction>
+  <task>
+    <statement>
+      <p>
+        Single linkage.
+      </p>
+    </statement>
+  </task>
+    <task>
+    <statement>
+      <p>
+        Complete linkage.
+      </p>
+    </statement>
+  </task>
+    <task>
+    <statement>
+      <p>
+        Average linkage.
+      </p>
+    </statement>
+  </task>
+    <task>
+    <statement>
+      <p>
+        Centroid linkage.
+      </p>
+    </statement>
+  </task>
+
+  </exercise>
+
+
+<exercise xml:id="ex-hierarchical-clustering-manhattan">
+  <title>Clustering: Manhattan Distance as similarity measure</title>
+  <introduction>
+    <p>
+      Consider six observations in the plane, labeled
+      <m>A</m>, <m>B</m>, <m>C</m>, <m>D</m>, <m>E</m>, and <m>F</m>,
+      with coordinates given below:
+    </p>
+    <table xml:id="tab-planar-observations-manhattan">
+      <title>Planar observations</title>
+      <tabular>
+        <row>
+          <cell>Observation</cell>
+          <cell><m>x_1</m></cell>
+          <cell><m>x_2</m></cell>
+        </row>
+        <row><cell>A</cell><cell>0.0</cell><cell>0.0</cell></row>
+        <row><cell>B</cell><cell>0.8</cell><cell>0.3</cell></row>
+        <row><cell>C</cell><cell>2.8</cell><cell>1.8</cell></row>
+        <row><cell>D</cell><cell>3.5</cell><cell>2.1</cell></row>
+        <row><cell>E</cell><cell>6.0</cell><cell>0.2</cell></row>
+        <row><cell>F</cell><cell>6.5</cell><cell>1.0</cell></row>
+      </tabular>
+    </table>
+    <p>
+      Instead of Euclidean distance, use the Manhattan distance,
+      defined by
+    
+    <md>
+      d_1(P,Q)=|x_{P,1}-x_{Q,1}|+|x_{P,2}-x_{Q,2}|.
+    </md>
+    </p>
+    <p>
+      The resulting pairwise dissimilarity matrix is:
+    </p>
+    <table xml:id="tab-manhattan-distance-matrix">
+      <title>Pairwise Manhattan distance matrix</title>
+      <tabular>
+        <row>
+          <cell>Observation</cell>
+          <cell><m>A</m></cell>
+          <cell><m>B</m></cell>
+          <cell><m>C</m></cell>
+          <cell><m>D</m></cell>
+          <cell><m>E</m></cell>
+          <cell><m>F</m></cell>
+        </row>
+        <row>
+          <cell><m>A</m></cell>
+          <cell>0</cell><cell>1.1</cell><cell>4.6</cell><cell>5.6</cell><cell>6.2</cell><cell>7.5</cell>
+        </row>
+        <row>
+          <cell><m>B</m></cell>
+          <cell>1.1</cell><cell>0</cell><cell>3.5</cell><cell>4.5</cell><cell>5.3</cell><cell>6.4</cell>
+        </row>
+        <row>
+          <cell><m>C</m></cell>
+          <cell>4.6</cell><cell>3.5</cell><cell>0</cell><cell>1.0</cell><cell>4.8</cell><cell>4.5</cell>
+        </row>
+        <row>
+          <cell><m>D</m></cell>
+          <cell>5.6</cell><cell>4.5</cell><cell>1.0</cell><cell>0</cell><cell>4.4</cell><cell>4.1</cell>
+        </row>
+        <row>
+          <cell><m>E</m></cell>
+          <cell>6.2</cell><cell>5.3</cell><cell>4.8</cell><cell>4.4</cell><cell>0</cell><cell>1.3</cell>
+        </row>
+        <row>
+          <cell><m>F</m></cell>
+          <cell>7.5</cell><cell>6.4</cell><cell>4.5</cell><cell>4.1</cell><cell>1.3</cell><cell>0</cell>
+        </row>
+      </tabular>
+    </table>
+    <p>
+      For each linkage method below, construct the full dendrogram.
+      Show the sequence of fusions and label the dissimilarity height
+      at which each fusion occurs. For centroid linkage, use the
+      Manhattan distance between the coordinate-wise centroids of
+      the clusters.
+    </p>
+  </introduction>
+
+  <task>
+    <statement>
+      <p>Use single linkage.</p>
+    </statement>
+    <solution>
+      <p>The sequence of fusions is:</p>
+      <p><m>C</m> and <m>D</m> merge at height <m>1.0</m>.</p>
+      <p><m>A</m> and <m>B</m> merge at height <m>1.1</m>.</p>
+      <p><m>E</m> and <m>F</m> merge at height <m>1.3</m>.</p>
+      <p>
+        The clusters <m>\{A,B\}</m> and <m>\{C,D\}</m>
+        merge at height <m>3.5</m>.
+      </p>
+      <p>
+        Finally, <m>\{A,B,C,D\}</m> and <m>\{E,F\}</m>
+        merge at height <m>4.1</m>.
+      </p>
+    </solution>
+  </task>
+
+  <task>
+    <statement>
+      <p>Use complete linkage.</p>
+    </statement>
+    <solution>
+      <p>The sequence of fusions is:</p>
+      <p><m>C</m> and <m>D</m> merge at height <m>1.0</m>.</p>
+      <p><m>A</m> and <m>B</m> merge at height <m>1.1</m>.</p>
+      <p><m>E</m> and <m>F</m> merge at height <m>1.3</m>.</p>
+      <p>
+        The clusters <m>\{C,D\}</m> and <m>\{E,F\}</m>
+        merge at height <m>4.8</m>.
+      </p>
+      <p>
+        Finally, <m>\{A,B\}</m> and <m>\{C,D,E,F\}</m>
+        merge at height <m>7.5</m>.
+      </p>
+    </solution>
+  </task>
+
+  <task>
+    <statement>
+      <p>Use average linkage.</p>
+    </statement>
+    <solution>
+      <p>The sequence of fusions is:</p>
+      <p><m>C</m> and <m>D</m> merge at height <m>1.0</m>.</p>
+      <p><m>A</m> and <m>B</m> merge at height <m>1.1</m>.</p>
+      <p><m>E</m> and <m>F</m> merge at height <m>1.3</m>.</p>
+      <p>
+        The clusters <m>\{A,B\}</m> and <m>\{C,D\}</m>
+        merge at height <m>4.55</m>, since the average of
+        their four pairwise distances is
+      
+      <md>
+        \frac{4.6+5.6+3.5+4.5}{4}=4.55.
+      </md>
+      </p>
+      <p>
+        Finally, <m>\{A,B,C,D\}</m> and <m>\{E,F\}</m>
+        merge at height <m>6.4625</m>.
+      </p>
+    </solution>
+  </task>
+
+  <task>
+    <statement>
+      <p>Use centroid linkage.</p>
+    </statement>
+    <solution>
+      <p>The sequence of fusions is:</p>
+      <p><m>C</m> and <m>D</m> merge at height <m>1.0</m>.</p>
+      <p><m>A</m> and <m>B</m> merge at height <m>1.1</m>.</p>
+      <p><m>E</m> and <m>F</m> merge at height <m>1.3</m>.</p>
+      <p>
+        The centroids of the clusters <m>\{C,D\}</m> and
+        <m>\{E,F\}</m> are <m>(3.15,1.95)</m> and
+        <m>(6.25,0.6)</m>, respectively. Their Manhattan
+        distance is
+      
+      <md>
+        |6.25-3.15|+|0.6-1.95|=4.45.
+      </md>
+      </p>
+      <p>
+        Thus, <m>\{C,D\}</m> and <m>\{E,F\}</m> merge at
+        height <m>4.45</m>.
+      </p>
+      <p>
+        The centroid of <m>\{C,D,E,F\}</m> is
+        <m>(4.7,1.275)</m>, while the centroid of
+        <m>\{A,B\}</m> is <m>(0.4,0.15)</m>. Their
+        Manhattan distance is
+      
+      <md>
+        |4.7-0.4|+|1.275-0.15|=5.425.
+      </md>
+      </p>
+      <p>
+        Finally, <m>\{A,B\}</m> and <m>\{C,D,E,F\}</m>
+        merge at height <m>5.425</m>.
+      </p>
+    </solution>
+  </task>
+</exercise>
 
   </subsection>
 

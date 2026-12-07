@@ -123,7 +123,7 @@
         <mrow>   \amp= \beta_0 + \sum\limits_{j=1}^p{(\sum\limits_{i=1}^n{\alpha_i x_{ij}}) x_j} </mrow>
         <mrow> \amp= \beta_0 + \sum\limits_{i=1}^n{\alpha_i \langle x, x_i\rangle}</mrow>
       </md>
-      Only support vectors have <m>\alpha_i \neq 0.</m> So if we let the <m>\mathcal{S}</m> be the set of indices for the support vectors among the <m>n</m> data points, then we only need to evaluate <m>\mathcal{S}</m> terms
+      Only support vectors have <m>\alpha_i \neq 0.</m> So if we let <m>\mathcal{S}</m> be the set of indices for the support vectors among the <m>n</m> data points, then we only need to evaluate <m>\mathcal{S}</m> terms
       <md>f(x)=\beta_0 + \sum\limits_{i \in \mathcal{S}}{\alpha_i \langle x,x_i \rangle}.</md>   
       <ul>
         <li>
@@ -293,7 +293,7 @@ where <m>0 \leq \gamma \leq \pi</m>.
       <ul>
         <li>
           <p>
-            So we only need to know how close or similar the data points are to each other (not there exact coordinates in the enlarged space). 
+            So we only need to know how close or similar the data points are to each other (not their exact coordinates in the enlarged space). 
           </p>
         </li>
         <li>
@@ -303,7 +303,7 @@ where <m>0 \leq \gamma \leq \pi</m>.
         </li>
         <li>
           <p>
-            <term>kernel</term> <m>K(x_i,x_i')</m> is a more generalized way of thinking about how close or similar to samples are. It provides a family of alternatives and generalizations to the dot product <m>\langle x_i,x_i' \rangle</m>. 
+            <term>kernel</term> <m>K(x_i,x_i')</m> is a more generalized way of thinking about how close or similar samples are. It provides a family of alternatives and generalizations to the dot product <m>\langle x_i,x_i' \rangle</m>. 
           </p>
         </li>
         <li>

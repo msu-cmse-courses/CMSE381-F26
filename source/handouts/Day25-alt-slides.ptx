@@ -182,7 +182,7 @@
       <ul>
         <li>
             <p>
-                <m>0 \lt \epsilon_i \gt 1</m>: Allow the ith observation to be within the margin <m>M</m>.
+                <m>0 \lt \epsilon_i \lt 1</m>: Allow the ith observation to be within the margin <m>M</m>.
             </p>
         </li>
         <li>
@@ -212,16 +212,16 @@
 
                         <li>
                             <p>
-                                If <m>\epsilon_i&gt;0</m>, then the observation
-                                is on the wrong side of the margin (violated
+                                If <m>0 \lt \epsilon_i \lt 1</m>, then the observation
+                                is on the wrong side of the margin but is correctly classified (violated
                                 margin).
                             </p>
                         </li>
 
                         <li>
                             <p>
-                                If <m>\epsilon_i&gt;1</m>, then the observation
-                                is on the wrong side of the hyperplane.
+                                If <m>\epsilon_i \gt 1</m>, then the observation
+                                is on the wrong side of the hyperplane and is misclassified.
                             </p>
                         </li>
                     </ul>
@@ -286,7 +286,7 @@
         <choice>
         <statement>
         <p>
-            <m>\epsilon_A \gt 0</m>
+            <m>\epsilon_A \gt 1</m>
             </p>
         </statement>
         </choice>
@@ -319,7 +319,7 @@
         <choice>
         <statement>
         <p>
-            <m>\epsilon_B \gt 0</m>
+            <m>\epsilon_B \gt 1</m>
             </p>
         </statement>
         </choice>
@@ -349,7 +349,7 @@
         <choice  correct="yes">
         <statement>
         <p>
-            <m>\epsilon_C \gt 0</m>
+            <m>\epsilon_C \gt 1</m>
             </p>
         </statement>
         <feedback>
@@ -558,7 +558,7 @@
 
                 <li>
                     <p>
-                        In the previous example, the total of the
+                        In the previous example, the total of
                         <m>\epsilon_i</m> was 4, so the hyperplane satisfies the
                         constraint for <m>C\geq 4</m>.
                     </p>

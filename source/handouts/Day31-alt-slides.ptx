@@ -471,7 +471,7 @@
             </p>
         </statement>
         <solution>
-            <image source="figures/Single_Linkage_Merge_ex1.png" width="80%">
+            <image source="figures/Single_Linkage_Merge_ex1" width="80%">
                 <shortdescription>A single linkage dendrogram for the example data.</shortdescription>
                 
             </image>

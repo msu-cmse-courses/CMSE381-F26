@@ -261,7 +261,7 @@
           <ul>
             <li><p>Now we have smooth joins. This is called a “cubic spline.”</p></li>
             <li><p>The model has 8 original degrees of freedom, plus three constraints (continuity, first-derivative continuity, and second-derivative continuity), leaving 5 degrees of freedom.</p></li>
-            <li><p>A cubic spline with <m>K</m> knots uses <m>3+K</m> degrees of freedom.</p></li>
+            <li><p>A cubic spline with <m>K</m> knots uses <m>K+4</m> degrees of freedom (including the intercept). </p></li>
           </ul>
         </p>
       </stack>
@@ -289,7 +289,7 @@
       </md>
     </p>
     <p>
-      What are the values of \(b_0\), \(b_1\), and \(b_2\) that make this a cubic spline?
+      What are the values of <m>b_0</m>, <m>b_1</m>, and <m>b_2</m> that make this a cubic spline?
     </p>
     <image source="figures/SplineMatchingExample.png">
       <shortdescription>Piecewise cubic polynomials illustrating spline matching at the breakpoint. </shortdescription>
@@ -297,7 +297,7 @@
   </statement>
   <hint>
     <p>
-      A cubic spline must be continuous and have continuous first and second derivatives at the breakpoint \(x=1\). Set the function values, first derivatives, and second derivatives equal at \(x=1\) to obtain a system of three equations.
+      A cubic spline must be continuous and have continuous first and second derivatives at the breakpoint <m>x=1</m>. Set the function values, first derivatives, and second derivatives equal at <m>x=1</m> to obtain a system of three equations.
     </p>
   </hint>
   <solution>
@@ -464,7 +464,7 @@
         <shortdescription>Wage versus Age scatter plot with a smooth cubic spline regression line joined at age fifty.</shortdescription>
       </image>
       <p><md>f(x)=\begin{cases}\beta_0^1+\beta_1^1x+\beta_2^1x^2+\beta_3^1x^3 &amp; x&lt;c\\\beta_0^2+\beta_1^2x+\beta_2^2x^2+\beta_3^2x^3 &amp; x&gt;c\end{cases}</md></p>
-      <p>With one knot, there are initially eight coefficients. Continuity of the function and its first two derivatives gives three constraints, leaving five degrees of freedom. A cubic spline with <m>K</m> knots uses <m>4+K</m> degrees of freedom.</p>
+      <p>With one knot, there are initially eight coefficients. Continuity of the function and its first two derivatives gives three constraints, leaving five degrees of freedom. A cubic spline with <m>K</m> knots uses <m>4+K</m> degrees of freedom (including the intercept).</p>
     </paragraphs>
     <paragraphs xml:id="cubic-spline-bases">
       <title>Basis representations</title>

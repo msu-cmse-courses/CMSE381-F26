@@ -522,16 +522,16 @@ where <m>N</m> is the number of points in the parent node, <m>N_{\text{left}}</m
   <task>
     <statement>
      <p>
-  Using recursive binary splitting with tree depth of 2, how many errors corresponding to possible splits will you need to compute?
+  Using recursive binary splitting with tree depth of 2 and the random number generator in table <xref ref="random_forest_splits_ex1"/>, how many errors corresponding to possible splits will you need to compute for the first split?
       </p>
     </statement>
     <answer>
       <p>
-        You will need to compute the errors for 4 rows in the table <xref ref="split_errors_ex1"/> to determine the first split.
+        You will need to compute the errors for 4 rows in table <xref ref="split_errors_ex1"/> to determine the first split along <m>X_2</m>, since <m>c_1=2</m> in table <xref ref="random_forest_splits_ex1"/>.
       </p>
-      <p>
+      <!-- <p>
         Next, you will need to compute 5 more errors for splitting one of the child nodes along <m>X_1</m>, and at most 3 more errors for splitting the other child node along <m>X_2</m>. So altogether, you will need to compute at most 12 errors to determine the first and second splits. This is because each split divides the data into two child nodes, and you will need to evaluate the potential splits for each child node separately.
-      </p>
+      </p> -->
     </answer>
   </task>
   <task>

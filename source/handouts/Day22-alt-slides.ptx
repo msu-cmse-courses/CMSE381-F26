@@ -1029,7 +1029,7 @@
         <li>
           <p>
             Gini index, cross-entropy, or misclassification error rate can be
-            used for pruning; however, the prediction accuracy is the goal, then
+            used for pruning; however, if the prediction accuracy is the goal, then
             classification error rate is preferable for pruning.
           </p>
         </li>

@@ -639,7 +639,107 @@
                 </li>
             </ul>
         </p>
+
     </paragraphs>
+
+<paragraphs>
+  <title>Textbook interpretation of <m>C</m> versus scikit-learn</title>
+  <image source="figures/SVM_bias_variance_explanation" width="95%">
+    <shortdescription>An illustration of the different interpretation of the parameter C in the textbook and scikit-learn implementations.</shortdescription>
+    
+  </image>
+  <p>An important distinction arises when comparing the definition of the
+  regularization parameter <m>C</m> in our textbook <term>Introduction to Statistical
+  Learning</term> (ISLR) with its definition in the Python
+  <term>scikit-learn</term> implementation of support vector
+  classification (<c>SVC</c>). Although both use the same notation,
+  the parameter has opposite interpretations in the two formulations.
+
+  In ISLR, <m>C</m> represents an upper bound on the total amount of
+  margin violation, expressed through the slack variables
+  <m>\epsilon_i</m>:
+  <md>
+    \sum_{i=1}^{n}\epsilon_i \leq C.
+  </md>
+  Thus, increasing <m>C</m> allows more margin violations. The classifier
+  can tolerate more observations being inside the margin or
+  misclassified, generally resulting in a wider margin, higher bias,
+  and lower variance. Conversely, decreasing <m>C</m> restricts the
+  allowable violations, encouraging a closer fit to the training data
+  and generally resulting in a narrower margin, lower bias, and higher
+  variance.
+  </p>
+<p>
+  In scikit-learn, <m>C</m> is instead a penalty parameter that controls
+  how strongly margin violations are penalized. The optimization
+  objective includes a term proportional to the sum of the hinge-loss
+  violations (the penalty a model receives not just for misclassifying a point, but also for points that fall within the margin):
+  <md>
+    \frac{1}{2}\|\boldsymbol{\beta}\|^2
+    + C\sum_{i=1}^{n}\xi_i,
+  </md>
+  where <m>\xi_i</m> denotes the hinge-loss violation for observation
+  <m>i</m>. Increasing <m>C</m> penalizes violations more heavily, encouraging
+  the classifier to fit the training data more closely. This generally
+  results in a narrower margin, lower bias, and higher variance.
+  Decreasing <m>C</m> reduces the penalty on violations, allowing a wider
+  margin and generally resulting in higher bias and lower variance.
+
+  The following table summarizes the opposite interpretations:
+  </p>
+  <tabular>
+    <title>Effect of increasing <m>C</m> in the two formulations</title>
+    <col width="25%"/>
+    <col width="37.5%"/>
+    <col width="37.5%"/>
+    <row>
+      <cell><p>Quantity</p></cell>
+      <cell><p>ISLR</p></cell>
+      <cell><p>scikit-learn</p></cell>
+    </row>
+    <row>
+      <cell><p>Meaning of <m>C</m></p></cell>
+      <cell><p>Budget for margin violations</p></cell>
+      <cell><p>Penalty on margin violations</p></cell>
+    </row>
+    <row>
+      <cell><p>Allowed violations</p></cell>
+      <cell><p>Increase</p></cell>
+      <cell><p>Decrease</p></cell>
+    </row>
+    <row>
+      <cell><p>Margin width</p></cell>
+      <cell><p>Generally increases</p></cell>
+      <cell><p>Generally decreases</p></cell>
+    </row>
+    <row>
+      <cell><p>Bias</p></cell>
+      <cell><p>Generally increases</p></cell>
+      <cell><p>Generally decreases</p></cell>
+    </row>
+    <row>
+      <cell><p>Variance</p></cell>
+      <cell><p>Generally decreases</p></cell>
+      <cell><p>Generally increases</p></cell>
+    </row>
+  </tabular>
+
+  <convention>
+    <title><m>C</m> in this course</title>
+<p>
+    
+    Unless explicitly stated otherwise, we follow our textbook's
+    interpretation of <m>C</m>. Therefore, when discussing support vector
+    classifiers in this course, increasing <m>C</m> means allowing more
+    margin violations, generally increasing bias and decreasing
+    variance. The scikit-learn interpretation will only be used when
+    explicitly specified.
+    </p>
+  </convention>
+
+  
+  
+</paragraphs>
 
     <paragraphs>
         <title>What affects the hyperplane?</title>
@@ -647,7 +747,7 @@
         <sidebyside widths="50% 50%">
             <image source="figures/Fig9-7d.png">
                 <shortdescription>
-                    Support vector classifier with a large value of C.
+                    Support vector classifier with a large value of <m>C</m>.
                 </shortdescription>
             </image>
 
